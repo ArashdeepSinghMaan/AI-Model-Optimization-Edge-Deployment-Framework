@@ -1,0 +1,114 @@
+11:00:24 train baseline (10 epochs)
+11:00:42   [fan_kp/baseline] epoch 1/10 loss 2.2597 (18s)
+11:00:59   [fan_kp/baseline] epoch 2/10 loss 0.2050 (36s)
+11:01:16   [fan_kp/baseline] epoch 3/10 loss 0.1014 (52s)
+11:01:35   [fan_kp/baseline] epoch 4/10 loss 0.0422 (71s)
+11:01:53   [fan_kp/baseline] epoch 5/10 loss 0.0269 (89s)
+11:02:11   [fan_kp/baseline] epoch 6/10 loss 0.0203 (107s)
+11:02:30   [fan_kp/baseline] epoch 7/10 loss 0.0174 (126s)
+11:02:47   [fan_kp/baseline] epoch 8/10 loss 0.0157 (143s)
+11:03:05   [fan_kp/baseline] epoch 9/10 loss 0.0149 (162s)
+11:03:22   [fan_kp/baseline] epoch 10/10 loss 0.0145 (178s)
+11:03:22 profiled 31 layers
+11:03:27    EXP-001 pytorch_fp32                       NME=   3.15  lat=2.297ms  b8=890fps  mem=17.609375
+11:03:32    EXP-002 pytorch_bf16                       NME=   3.15  lat=2.292ms  b8=1300fps  mem=16.47265625
+11:03:37    EXP-003 pytorch_fused_fp32                 NME=   3.15  lat=2.977ms  b8=691fps  mem=16.96484375
+11:03:42    EXP-004 torchscript_fp32                   NME=   3.15  lat=2.538ms  b8=871fps  mem=22.16015625
+11:03:45    EXP-005 ort_fp32                           NME=   3.15  lat=0.873ms  b8=1368fps  mem=16.25390625
+11:03:48    EXP-006 ort_fp32_opt_disabled              NME=   3.15  lat=1.647ms  b8=684fps  mem=None
+11:03:52    EXP-006 ort_fp32_opt_basic                 NME=   3.15  lat=1.635ms  b8=679fps  mem=None
+11:03:55    EXP-006 ort_fp32_opt_extended              NME=   3.15  lat=1.818ms  b8=657fps  mem=None
+11:03:58    EXP-006 ort_fp32_opt_all                   NME=   3.15  lat=0.968ms  b8=1383fps  mem=None
+11:04:01    EXP-007 ort_fp16                           NME=   3.15  lat=1.085ms  b8=1161fps  mem=15.82421875
+11:04:05    EXP-008 openvino_fp32                      NME=   3.15  lat=1.103ms  b8=1335fps  mem=46.3984375
+11:04:08    EXP-009 openvino_fp16ir                    NME=   3.15  lat=1.110ms  b8=1267fps  mem=45.84375
+11:04:12    EXP-010 ort_int8_minmax                    NME=   3.15  lat=0.535ms  b8=2625fps  mem=11.0859375
+11:04:17    EXP-011 ort_int8_entropy                   NME=   3.15  lat=0.532ms  b8=2610fps  mem=11.0859375
+11:04:22    EXP-012 ort_int8_percentile                NME=   3.15  lat=0.498ms  b8=2068fps  mem=11.07421875
+11:04:26    EXP-013 openvino_int8_nncf                 NME=   3.15  lat=0.341ms  b8=5681fps  mem=48.75
+11:04:28 QAT fine-tune
+11:04:52   [fan_kp/qat] epoch 1/2 loss 0.0191 (24s)
+11:05:15   [fan_kp/qat] epoch 2/2 loss 0.0160 (47s)
+11:05:20    EXP-014 ort_int8_qat                       NME=   3.14  lat=0.495ms  b8=2608fps  mem=11.08203125
+11:05:23    EXP-014 openvino_int8_qat                  NME=   3.14  lat=0.388ms  b8=6517fps  mem=48.71484375
+11:05:42   [fan_kp/unstructured50] epoch 1/2 loss 0.0217 (19s)
+11:06:00   [fan_kp/unstructured50] epoch 2/2 loss 0.0116 (37s)
+11:06:05    EXP-015 pytorch_fp32                       NME=   3.13  lat=2.553ms  b8=838fps  mem=17.59765625
+11:06:08    EXP-015 ort_fp32                           NME=   3.13  lat=0.817ms  b8=1410fps  mem=16.25390625
+11:06:26   [fan_kp/structured10] epoch 1/2 loss 0.2777 (17s)
+11:06:43   [fan_kp/structured10] epoch 2/2 loss 0.0230 (34s)
+11:06:47    EXP-016 pytorch_fp32                       NME=   3.22  lat=2.928ms  b8=917fps  mem=17.26171875
+11:06:51    EXP-016 ort_fp32                           NME=   3.22  lat=1.018ms  b8=1336fps  mem=14.0625
+11:07:03   [fan_kp/structured30] epoch 1/2 loss 1.5233 (12s)
+11:07:14   [fan_kp/structured30] epoch 2/2 loss 0.1746 (23s)
+11:07:19    EXP-017 pytorch_fp32                       NME=   9.57  lat=1.794ms  b8=1127fps  mem=16.5859375
+11:07:22    EXP-017 ort_fp32                           NME=   9.57  lat=0.726ms  b8=1747fps  mem=12.9375
+11:07:25    EXP-022 prune30_openvino_int8              NME=   9.80  lat=0.468ms  b8=6008fps  mem=49.71484375
+11:07:28    EXP-022 prune30_ort_int8                   NME=   9.84  lat=0.391ms  b8=3566fps  mem=10.26953125
+11:07:36   [fan_kp/structured50] epoch 1/2 loss 1.5164 (8s)
+11:07:44   [fan_kp/structured50] epoch 2/2 loss 0.1938 (15s)
+11:07:48    EXP-018 pytorch_fp32                       NME=   7.78  lat=1.683ms  b8=1728fps  mem=16.1171875
+11:07:51    EXP-018 ort_fp32                           NME=   7.78  lat=0.397ms  b8=3636fps  mem=11.0078125
+11:07:54    EXP-022 prune50_openvino_int8              NME=   7.85  lat=0.347ms  b8=6631fps  mem=48.21484375
+11:07:57    EXP-022 prune50_ort_int8                   NME=   7.83  lat=0.288ms  b8=4667fps  mem=10.09765625
+11:08:01   [fan_kp/structured70] epoch 1/2 loss 1.2469 (4s)
+11:08:05   [fan_kp/structured70] epoch 2/2 loss 0.3354 (9s)
+11:08:10    EXP-019 pytorch_fp32                       NME=  79.00  lat=1.352ms  b8=2710fps  mem=14.02734375
+11:08:12    EXP-019 ort_fp32                           NME=  79.00  lat=0.340ms  b8=4741fps  mem=9.984375
+11:08:12 train student_w050_nokd (10 epochs)
+11:08:20   [fan_kp/student_w050_nokd] epoch 1/10 loss 5.0655 (8s)
+11:08:27   [fan_kp/student_w050_nokd] epoch 2/10 loss 0.2798 (15s)
+11:08:35   [fan_kp/student_w050_nokd] epoch 3/10 loss 0.1869 (23s)
+11:08:42   [fan_kp/student_w050_nokd] epoch 4/10 loss 0.1491 (30s)
+11:08:49   [fan_kp/student_w050_nokd] epoch 5/10 loss 0.1246 (37s)
+11:08:57   [fan_kp/student_w050_nokd] epoch 6/10 loss 0.1062 (45s)
+11:09:05   [fan_kp/student_w050_nokd] epoch 7/10 loss 0.0940 (53s)
+11:09:12   [fan_kp/student_w050_nokd] epoch 8/10 loss 0.0868 (60s)
+11:09:20   [fan_kp/student_w050_nokd] epoch 9/10 loss 0.0836 (68s)
+11:09:27   [fan_kp/student_w050_nokd] epoch 10/10 loss 0.0825 (75s)
+11:09:32    EXP-020 pytorch_fp32                       NME=   4.58  lat=1.323ms  b8=1868fps  mem=15.7421875
+11:09:34    EXP-020 ort_fp32                           NME=   4.58  lat=0.351ms  b8=3762fps  mem=11.0078125
+11:09:34 train student_w050_kd (10 epochs)
+11:09:47   [fan_kp/student_w050_kd] epoch 1/10 loss 5.0653 (13s)
+11:10:00   [fan_kp/student_w050_kd] epoch 2/10 loss 0.2738 (26s)
+11:10:13   [fan_kp/student_w050_kd] epoch 3/10 loss 0.1813 (39s)
+11:10:25   [fan_kp/student_w050_kd] epoch 4/10 loss 0.1447 (51s)
+11:10:38   [fan_kp/student_w050_kd] epoch 5/10 loss 0.1209 (64s)
+11:10:51   [fan_kp/student_w050_kd] epoch 6/10 loss 0.1028 (77s)
+11:11:03   [fan_kp/student_w050_kd] epoch 7/10 loss 0.0911 (89s)
+11:11:17   [fan_kp/student_w050_kd] epoch 8/10 loss 0.0841 (102s)
+11:11:30   [fan_kp/student_w050_kd] epoch 9/10 loss 0.0809 (115s)
+11:11:43   [fan_kp/student_w050_kd] epoch 10/10 loss 0.0798 (129s)
+11:11:49    EXP-021 pytorch_fp32                       NME=   4.62  lat=1.918ms  b8=1406fps  mem=16.0
+11:11:52    EXP-021 ort_fp32                           NME=   4.62  lat=0.536ms  b8=2596fps  mem=11.0078125
+11:12:10 sensitivity: fp32=3.15 all-int8-sim=3.15 worst layer head (+0.03)
+11:12:11    e2e naive: numpy pre + PyTorch eager FP32      4.256 ms  (235 FPS)  {'capture': 0.18099499993695645, 'preprocess': 0.12253900013092789, 'inference': 3.695896500175877, 'postprocess': 0.20172950007690815}
+11:12:11    e2e opencv blob + ORT FP32                     1.427 ms  (701 FPS)  {'capture': 0.13784949987893924, 'preprocess': 0.052207999488018686, 'inference': 1.066223000179889, 'postprocess': 0.15413499977512402}
+11:12:12    e2e uint8 resize+LUT + OpenVINO FP32           1.610 ms  (621 FPS)  {'capture': 0.12584649994096253, 'preprocess': 0.048934999540506396, 'inference': 1.3315884998519323, 'postprocess': 0.10687750000215601}
+11:12:12    e2e opencv blob + OpenVINO INT8                0.768 ms  (1301 FPS)  {'capture': 0.09967049982151366, 'preprocess': 0.03338850001455285, 'inference': 0.5370535000110976, 'postprocess': 0.08258999969257275}
+11:12:12 done fan_kp
+11:23:00 load baseline
+11:23:07   [fan_kp/structured50_longft] epoch 1/10 loss 2.8327 (8s)
+11:23:15   [fan_kp/structured50_longft] epoch 2/10 loss 0.2386 (16s)
+11:23:23   [fan_kp/structured50_longft] epoch 3/10 loss 0.1289 (24s)
+11:23:31   [fan_kp/structured50_longft] epoch 4/10 loss 0.0957 (31s)
+11:23:39   [fan_kp/structured50_longft] epoch 5/10 loss 0.0797 (39s)
+11:23:47   [fan_kp/structured50_longft] epoch 6/10 loss 0.0709 (47s)
+11:23:54   [fan_kp/structured50_longft] epoch 7/10 loss 0.0659 (54s)
+11:24:01   [fan_kp/structured50_longft] epoch 8/10 loss 0.0629 (61s)
+11:24:08   [fan_kp/structured50_longft] epoch 9/10 loss 0.0614 (68s)
+11:24:15   [fan_kp/structured50_longft] epoch 10/10 loss 0.0609 (76s)
+11:24:20    EXP-027 pytorch_fp32                       NME=   3.87  lat=1.644ms  b8=1314fps  mem=15.98046875
+11:24:22    EXP-027 ort_fp32                           NME=   3.87  lat=0.400ms  b8=3519fps  mem=10.85546875
+11:24:27   [fan_kp/structured70_longft] epoch 1/10 loss 2.0860 (4s)
+11:24:31   [fan_kp/structured70_longft] epoch 2/10 loss 0.4011 (9s)
+11:24:35   [fan_kp/structured70_longft] epoch 3/10 loss 0.2737 (13s)
+11:24:39   [fan_kp/structured70_longft] epoch 4/10 loss 0.2416 (17s)
+11:24:44   [fan_kp/structured70_longft] epoch 5/10 loss 0.2191 (21s)
+11:24:48   [fan_kp/structured70_longft] epoch 6/10 loss 0.2044 (26s)
+11:24:52   [fan_kp/structured70_longft] epoch 7/10 loss 0.1921 (30s)
+11:24:56   [fan_kp/structured70_longft] epoch 8/10 loss 0.1869 (34s)
+11:25:01   [fan_kp/structured70_longft] epoch 9/10 loss 0.1802 (38s)
+11:25:04   [fan_kp/structured70_longft] epoch 10/10 loss 0.1793 (42s)
+11:25:08    EXP-027 pytorch_fp32                       NME=  14.51  lat=0.943ms  b8=2810fps  mem=14.0390625
+11:25:11    EXP-027 ort_fp32                           NME=  14.51  lat=0.338ms  b8=4920fps  mem=9.83203125

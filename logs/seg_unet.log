@@ -1,0 +1,104 @@
+10:27:33 train baseline (8 epochs)
+10:28:08   [seg_unet/baseline] epoch 1/8 loss 0.9248 (35s)
+10:28:42   [seg_unet/baseline] epoch 2/8 loss 0.2611 (69s)
+10:29:16   [seg_unet/baseline] epoch 3/8 loss 0.1297 (103s)
+10:29:52   [seg_unet/baseline] epoch 4/8 loss 0.0801 (138s)
+10:30:26   [seg_unet/baseline] epoch 5/8 loss 0.0346 (172s)
+10:31:01   [seg_unet/baseline] epoch 6/8 loss 0.0249 (208s)
+10:31:37   [seg_unet/baseline] epoch 7/8 loss 0.0217 (244s)
+10:32:14   [seg_unet/baseline] epoch 8/8 loss 0.0205 (281s)
+10:32:14 profiled 43 layers
+10:32:20    EXP-001 pytorch_fp32                       mIoU=  98.15  lat=3.515ms  b8=499fps  mem=19.40234375
+10:32:25    EXP-002 pytorch_bf16                       mIoU=  98.14  lat=3.508ms  b8=929fps  mem=17.953125
+10:32:31    EXP-003 pytorch_fused_fp32                 mIoU=  98.15  lat=4.018ms  b8=467fps  mem=18.89453125
+10:32:36    EXP-004 torchscript_fp32                   mIoU=  98.15  lat=2.963ms  b8=508fps  mem=24.0234375
+10:32:40    EXP-005 ort_fp32                           mIoU=  98.15  lat=1.399ms  b8=750fps  mem=16.80078125
+10:32:45    EXP-006 ort_fp32_opt_disabled              mIoU=  98.15  lat=3.127ms  b8=392fps  mem=None
+10:32:50    EXP-006 ort_fp32_opt_basic                 mIoU=  98.15  lat=3.077ms  b8=356fps  mem=None
+10:32:55    EXP-006 ort_fp32_opt_extended              mIoU=  98.15  lat=2.813ms  b8=348fps  mem=None
+10:32:59    EXP-006 ort_fp32_opt_all                   mIoU=  98.15  lat=1.505ms  b8=754fps  mem=None
+10:33:03    EXP-007 ort_fp16                           mIoU=  98.15  lat=1.747ms  b8=660fps  mem=17.9140625
+10:33:07    EXP-008 openvino_fp32                      mIoU=  98.15  lat=1.678ms  b8=723fps  mem=44.23828125
+10:33:11    EXP-009 openvino_fp16ir                    mIoU=  98.15  lat=1.658ms  b8=793fps  mem=45.57421875
+10:33:16    EXP-010 ort_int8_minmax                    mIoU=  98.14  lat=0.980ms  b8=1230fps  mem=11.7265625
+10:33:25    EXP-011 ort_int8_entropy                   mIoU=  98.14  lat=0.873ms  b8=1314fps  mem=11.7265625
+10:33:33    EXP-012 ort_int8_percentile                mIoU=  98.13  lat=0.865ms  b8=1304fps  mem=11.73046875
+10:33:37    EXP-013 openvino_int8_nncf                 mIoU=  98.13  lat=0.735ms  b8=2906fps  mem=48.4609375
+10:33:40 QAT fine-tune
+10:34:33   [seg_unet/qat] epoch 1/2 loss 0.0196 (52s)
+10:35:25   [seg_unet/qat] epoch 2/2 loss 0.0174 (105s)
+10:35:32    EXP-014 ort_int8_qat                       mIoU=  98.39  lat=0.812ms  b8=1234fps  mem=11.73046875
+10:35:36    EXP-014 openvino_int8_qat                  mIoU=  98.38  lat=0.560ms  b8=3664fps  mem=49.6953125
+10:36:18   [seg_unet/unstructured50] epoch 1/2 loss 0.0180 (40s)
+10:36:59   [seg_unet/unstructured50] epoch 2/2 loss 0.0115 (81s)
+10:37:05    EXP-015 pytorch_fp32                       mIoU=  98.20  lat=3.886ms  b8=415fps  mem=19.40625
+10:37:09    EXP-015 ort_fp32                           mIoU=  98.20  lat=1.524ms  b8=754fps  mem=16.80859375
+10:37:42   [seg_unet/structured10] epoch 1/2 loss 0.0495 (32s)
+10:38:13   [seg_unet/structured10] epoch 2/2 loss 0.0284 (63s)
+10:38:19    EXP-016 pytorch_fp32                       mIoU=  97.80  lat=4.169ms  b8=429fps  mem=19.046875
+10:38:23    EXP-016 ort_fp32                           mIoU=  97.80  lat=1.906ms  b8=702fps  mem=15.96875
+10:38:46   [seg_unet/structured30] epoch 1/2 loss 0.2307 (21s)
+10:39:07   [seg_unet/structured30] epoch 2/2 loss 0.1443 (43s)
+10:39:12    EXP-017 pytorch_fp32                       mIoU=  96.21  lat=2.765ms  b8=676fps  mem=17.56640625
+10:39:15    EXP-017 ort_fp32                           mIoU=  96.21  lat=1.376ms  b8=998fps  mem=14.14453125
+10:39:19    EXP-022 prune30_openvino_int8              mIoU=  96.20  lat=0.614ms  b8=3928fps  mem=50.9140625
+10:39:23    EXP-022 prune30_ort_int8                   mIoU=  96.22  lat=0.973ms  b8=1527fps  mem=11.671875
+10:39:39   [seg_unet/structured50] epoch 1/2 loss 0.2450 (16s)
+10:39:57   [seg_unet/structured50] epoch 2/2 loss 0.1481 (34s)
+10:40:02    EXP-018 pytorch_fp32                       mIoU=  95.93  lat=3.277ms  b8=732fps  mem=17.1796875
+10:40:05    EXP-018 ort_fp32                           mIoU=  95.93  lat=0.854ms  b8=1528fps  mem=12.0703125
+10:40:09    EXP-022 prune50_openvino_int8              mIoU=  95.96  lat=0.526ms  b8=4301fps  mem=48.265625
+10:40:12    EXP-022 prune50_ort_int8                   mIoU=  96.02  lat=0.712ms  b8=1773fps  mem=11.3671875
+10:40:23   [seg_unet/structured70] epoch 1/2 loss 0.6484 (10s)
+10:40:34   [seg_unet/structured70] epoch 2/2 loss 0.4566 (21s)
+10:40:39    EXP-019 pytorch_fp32                       mIoU=  33.33  lat=2.235ms  b8=798fps  mem=14.88671875
+10:40:42    EXP-019 ort_fp32                           mIoU=  33.33  lat=0.892ms  b8=1387fps  mem=10.671875
+10:40:42 train student_w050_nokd (8 epochs)
+10:41:03   [seg_unet/student_w050_nokd] epoch 1/8 loss 1.4655 (20s)
+10:41:21   [seg_unet/student_w050_nokd] epoch 2/8 loss 0.5392 (39s)
+10:41:39   [seg_unet/student_w050_nokd] epoch 3/8 loss 0.1852 (56s)
+10:41:57   [seg_unet/student_w050_nokd] epoch 4/8 loss 0.1102 (75s)
+10:42:17   [seg_unet/student_w050_nokd] epoch 5/8 loss 0.0699 (95s)
+10:42:36   [seg_unet/student_w050_nokd] epoch 6/8 loss 0.0532 (113s)
+10:42:54   [seg_unet/student_w050_nokd] epoch 7/8 loss 0.0461 (131s)
+10:43:10   [seg_unet/student_w050_nokd] epoch 8/8 loss 0.0440 (148s)
+10:43:16    EXP-020 pytorch_fp32                       mIoU=  97.56  lat=3.138ms  b8=810fps  mem=17.171875
+10:43:19    EXP-020 ort_fp32                           mIoU=  97.56  lat=1.297ms  b8=1170fps  mem=12.07421875
+10:43:19 train student_w050_kd (8 epochs)
+10:43:49   [seg_unet/student_w050_kd] epoch 1/8 loss 2.4413 (30s)
+10:44:17   [seg_unet/student_w050_kd] epoch 2/8 loss 0.9947 (57s)
+10:44:53   [seg_unet/student_w050_kd] epoch 3/8 loss 0.2475 (93s)
+10:45:25   [seg_unet/student_w050_kd] epoch 4/8 loss 0.1318 (126s)
+10:45:55   [seg_unet/student_w050_kd] epoch 5/8 loss 0.0921 (156s)
+10:46:25   [seg_unet/student_w050_kd] epoch 6/8 loss 0.0714 (186s)
+10:46:53   [seg_unet/student_w050_kd] epoch 7/8 loss 0.0611 (214s)
+10:47:26   [seg_unet/student_w050_kd] epoch 8/8 loss 0.0562 (247s)
+10:47:32    EXP-021 pytorch_fp32                       mIoU=  97.32  lat=2.835ms  b8=740fps  mem=17.25390625
+10:47:35    EXP-021 ort_fp32                           mIoU=  97.32  lat=1.157ms  b8=1068fps  mem=12.07421875
+10:48:17 sensitivity: fp32=98.15 all-int8-sim=98.15 worst layer d1.conv2.conv (-0.01)
+10:48:18    e2e naive: numpy pre + PyTorch eager FP32      6.113 ms  (164 FPS)  {'capture': 0.18980200002260972, 'preprocess': 0.16420400015704217, 'inference': 5.649434499900963, 'postprocess': 0.09323300014330016}
+10:48:19    e2e opencv blob + ORT FP32                     1.950 ms  (513 FPS)  {'capture': 0.140751999879285, 'preprocess': 0.055327999689325225, 'inference': 1.6545254998163728, 'postprocess': 0.06941700007701002}
+10:48:19    e2e uint8 resize+LUT + OpenVINO FP32           2.495 ms  (401 FPS)  {'capture': 0.13684200007446634, 'preprocess': 0.06848799989711551, 'inference': 2.223145000016302, 'postprocess': 0.05670499990628741}
+10:48:20    e2e opencv blob + OpenVINO INT8                1.279 ms  (782 FPS)  {'capture': 0.13957049986856873, 'preprocess': 0.06305250008153962, 'inference': 0.997670500055392, 'postprocess': 0.05894800005989964}
+10:48:20 done seg_unet
+11:16:19 load baseline
+11:16:37   [seg_unet/structured50_longft] epoch 1/8 loss 0.2925 (18s)
+11:16:55   [seg_unet/structured50_longft] epoch 2/8 loss 0.1547 (36s)
+11:17:14   [seg_unet/structured50_longft] epoch 3/8 loss 0.0946 (55s)
+11:17:32   [seg_unet/structured50_longft] epoch 4/8 loss 0.0665 (73s)
+11:17:51   [seg_unet/structured50_longft] epoch 5/8 loss 0.0525 (92s)
+11:18:11   [seg_unet/structured50_longft] epoch 6/8 loss 0.0457 (112s)
+11:18:29   [seg_unet/structured50_longft] epoch 7/8 loss 0.0428 (130s)
+11:18:49   [seg_unet/structured50_longft] epoch 8/8 loss 0.0417 (150s)
+11:18:55    EXP-027 pytorch_fp32                       mIoU=  97.95  lat=3.464ms  b8=656fps  mem=17.14453125
+11:18:59    EXP-027 ort_fp32                           mIoU=  97.95  lat=1.129ms  b8=934fps  mem=11.80078125
+11:19:13   [seg_unet/structured70_longft] epoch 1/8 loss 0.7673 (14s)
+11:19:26   [seg_unet/structured70_longft] epoch 2/8 loss 0.4612 (28s)
+11:19:39   [seg_unet/structured70_longft] epoch 3/8 loss 0.3548 (40s)
+11:19:51   [seg_unet/structured70_longft] epoch 4/8 loss 0.2996 (52s)
+11:20:02   [seg_unet/structured70_longft] epoch 5/8 loss 0.2693 (63s)
+11:20:13   [seg_unet/structured70_longft] epoch 6/8 loss 0.2540 (74s)
+11:20:24   [seg_unet/structured70_longft] epoch 7/8 loss 0.2469 (85s)
+11:20:35   [seg_unet/structured70_longft] epoch 8/8 loss 0.2450 (96s)
+11:20:39    EXP-027 pytorch_fp32                       mIoU=  37.16  lat=1.793ms  b8=1312fps  mem=14.8828125
+11:20:42    EXP-027 ort_fp32                           mIoU=  37.16  lat=0.687ms  b8=2573fps  mem=10.47265625

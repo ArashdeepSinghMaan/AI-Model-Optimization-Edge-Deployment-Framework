@@ -1,0 +1,130 @@
+10:48:20 train baseline (12 epochs)
+10:48:36   [det_centernet/baseline] epoch 1/12 loss 2.4090 (16s)
+10:48:53   [det_centernet/baseline] epoch 2/12 loss 0.8693 (33s)
+10:49:10   [det_centernet/baseline] epoch 3/12 loss 0.5246 (50s)
+10:49:26   [det_centernet/baseline] epoch 4/12 loss 0.4035 (66s)
+10:49:42   [det_centernet/baseline] epoch 5/12 loss 0.3585 (82s)
+10:49:59   [det_centernet/baseline] epoch 6/12 loss 0.3420 (99s)
+10:50:16   [det_centernet/baseline] epoch 7/12 loss 0.3011 (116s)
+10:50:34   [det_centernet/baseline] epoch 8/12 loss 0.2446 (134s)
+10:50:50   [det_centernet/baseline] epoch 9/12 loss 0.2272 (150s)
+10:51:06   [det_centernet/baseline] epoch 10/12 loss 0.2096 (166s)
+10:51:22   [det_centernet/baseline] epoch 11/12 loss 0.1987 (182s)
+10:51:37   [det_centernet/baseline] epoch 12/12 loss 0.1695 (197s)
+10:51:38 profiled 31 layers
+10:51:43    EXP-001 pytorch_fp32                       mAP50_95=  88.70  lat=2.104ms  b8=866fps  mem=17.89453125
+10:51:47    EXP-002 pytorch_bf16                       mAP50_95=  88.58  lat=2.009ms  b8=1433fps  mem=16.7265625
+10:51:52    EXP-003 pytorch_fused_fp32                 mAP50_95=  88.70  lat=2.263ms  b8=953fps  mem=17.16796875
+10:51:57    EXP-004 torchscript_fp32                   mAP50_95=  88.70  lat=1.555ms  b8=1218fps  mem=22.68359375
+10:51:59    EXP-005 ort_fp32                           mAP50_95=  88.70  lat=0.651ms  b8=1773fps  mem=15.453125
+10:52:03    EXP-006 ort_fp32_opt_disabled              mAP50_95=  88.70  lat=1.402ms  b8=883fps  mem=None
+10:52:06    EXP-006 ort_fp32_opt_basic                 mAP50_95=  88.70  lat=1.376ms  b8=888fps  mem=None
+10:52:09    EXP-006 ort_fp32_opt_extended              mAP50_95=  88.70  lat=1.254ms  b8=919fps  mem=None
+10:52:12    EXP-006 ort_fp32_opt_all                   mAP50_95=  88.70  lat=0.704ms  b8=1740fps  mem=None
+10:52:15    EXP-007 ort_fp16                           mAP50_95=  88.68  lat=0.749ms  b8=1668fps  mem=16.26953125
+10:52:18    EXP-008 openvino_fp32                      mAP50_95=  88.70  lat=1.119ms  b8=1257fps  mem=47.171875
+10:52:22    EXP-009 openvino_fp16ir                    mAP50_95=  88.68  lat=1.413ms  b8=1492fps  mem=43.91796875
+10:52:25    EXP-010 ort_int8_minmax                    mAP50_95=  88.09  lat=0.415ms  b8=3333fps  mem=11.09765625
+10:52:30    EXP-011 ort_int8_entropy                   mAP50_95=  88.09  lat=0.349ms  b8=3727fps  mem=11.1015625
+10:52:34    EXP-012 ort_int8_percentile                mAP50_95=  87.13  lat=0.349ms  b8=3637fps  mem=11.1015625
+10:52:38    EXP-013 openvino_int8_nncf                 mAP50_95=  88.60  lat=0.333ms  b8=8062fps  mem=45.98828125
+10:52:39 QAT fine-tune
+10:52:57   [det_centernet/qat] epoch 1/3 loss 0.1851 (18s)
+10:53:17   [det_centernet/qat] epoch 2/3 loss 0.1758 (38s)
+10:53:36   [det_centernet/qat] epoch 3/3 loss 0.1563 (57s)
+10:53:41    EXP-014 ort_int8_qat                       mAP50_95=  87.28  lat=0.409ms  b8=3279fps  mem=11.10546875
+10:53:44    EXP-014 openvino_int8_qat                  mAP50_95=  88.00  lat=0.358ms  b8=8219fps  mem=47.8203125
+10:54:00   [det_centernet/unstructured50] epoch 1/3 loss 0.2300 (15s)
+10:54:14   [det_centernet/unstructured50] epoch 2/3 loss 0.2018 (29s)
+10:54:29   [det_centernet/unstructured50] epoch 3/3 loss 0.1657 (44s)
+10:54:34    EXP-015 pytorch_fp32                       mAP50_95=  87.78  lat=2.628ms  b8=1080fps  mem=17.8828125
+10:54:37    EXP-015 ort_fp32                           mAP50_95=  87.78  lat=0.693ms  b8=1759fps  mem=15.87890625
+10:54:51   [det_centernet/structured10] epoch 1/3 loss 0.2515 (13s)
+10:55:03   [det_centernet/structured10] epoch 2/3 loss 0.2316 (26s)
+10:55:17   [det_centernet/structured10] epoch 3/3 loss 0.1780 (39s)
+10:55:21    EXP-016 pytorch_fp32                       mAP50_95=  87.97  lat=2.340ms  b8=867fps  mem=17.4609375
+10:55:24    EXP-016 ort_fp32                           mAP50_95=  87.97  lat=0.773ms  b8=1681fps  mem=14.2578125
+10:55:33   [det_centernet/structured30] epoch 1/3 loss 0.3602 (8s)
+10:55:42   [det_centernet/structured30] epoch 2/3 loss 0.2494 (17s)
+10:55:51   [det_centernet/structured30] epoch 3/3 loss 0.2080 (26s)
+10:55:55    EXP-017 pytorch_fp32                       mAP50_95=  86.14  lat=1.410ms  b8=1463fps  mem=16.1875
+10:55:58    EXP-017 ort_fp32                           mAP50_95=  86.14  lat=0.562ms  b8=2347fps  mem=13.14453125
+10:56:01    EXP-022 prune30_openvino_int8              mAP50_95=  85.87  lat=0.334ms  b8=6731fps  mem=48.79296875
+10:56:04    EXP-022 prune30_ort_int8                   mAP50_95=  85.45  lat=0.267ms  b8=5060fps  mem=10.359375
+10:56:09   [det_centernet/structured50] epoch 1/3 loss 0.8317 (5s)
+10:56:14   [det_centernet/structured50] epoch 2/3 loss 0.3185 (10s)
+10:56:20   [det_centernet/structured50] epoch 3/3 loss 0.2635 (16s)
+10:56:24    EXP-018 pytorch_fp32                       mAP50_95=  82.95  lat=1.412ms  b8=2269fps  mem=16.17578125
+10:56:27    EXP-018 ort_fp32                           mAP50_95=  82.95  lat=0.306ms  b8=4618fps  mem=11.1328125
+10:56:30    EXP-022 prune50_openvino_int8              mAP50_95=  82.86  lat=0.329ms  b8=8542fps  mem=47.42578125
+10:56:33    EXP-022 prune50_ort_int8                   mAP50_95=  82.34  lat=0.249ms  b8=6132fps  mem=10.12109375
+10:56:36   [det_centernet/structured70] epoch 1/3 loss 4.0773 (3s)
+10:56:39   [det_centernet/structured70] epoch 2/3 loss 0.8725 (6s)
+10:56:42   [det_centernet/structured70] epoch 3/3 loss 0.6275 (9s)
+10:56:46    EXP-019 pytorch_fp32                       mAP50_95=  68.36  lat=0.628ms  b8=3849fps  mem=8.88671875
+10:56:49    EXP-019 ort_fp32                           mAP50_95=  68.36  lat=0.234ms  b8=7642fps  mem=10.125
+10:56:49 train student_w050_nokd (12 epochs)
+10:56:55   [det_centernet/student_w050_nokd] epoch 1/12 loss 3.4109 (6s)
+10:57:01   [det_centernet/student_w050_nokd] epoch 2/12 loss 1.0128 (12s)
+10:57:06   [det_centernet/student_w050_nokd] epoch 3/12 loss 0.6451 (18s)
+10:57:12   [det_centernet/student_w050_nokd] epoch 4/12 loss 0.4616 (23s)
+10:57:17   [det_centernet/student_w050_nokd] epoch 5/12 loss 0.3798 (28s)
+10:57:23   [det_centernet/student_w050_nokd] epoch 6/12 loss 0.3747 (34s)
+10:57:28   [det_centernet/student_w050_nokd] epoch 7/12 loss 0.3371 (40s)
+10:57:34   [det_centernet/student_w050_nokd] epoch 8/12 loss 0.2809 (45s)
+10:57:39   [det_centernet/student_w050_nokd] epoch 9/12 loss 0.2514 (50s)
+10:57:44   [det_centernet/student_w050_nokd] epoch 10/12 loss 0.2403 (55s)
+10:57:50   [det_centernet/student_w050_nokd] epoch 11/12 loss 0.2237 (61s)
+10:57:56   [det_centernet/student_w050_nokd] epoch 12/12 loss 0.2032 (67s)
+10:58:00    EXP-020 pytorch_fp32                       mAP50_95=  86.82  lat=1.466ms  b8=2098fps  mem=15.98828125
+10:58:03    EXP-020 ort_fp32                           mAP50_95=  86.82  lat=0.283ms  b8=4610fps  mem=11.2421875
+10:58:03 train student_w050_kd (12 epochs)
+10:58:13   [det_centernet/student_w050_kd] epoch 1/12 loss 1.8983 (10s)
+10:58:23   [det_centernet/student_w050_kd] epoch 2/12 loss 0.5615 (20s)
+10:58:33   [det_centernet/student_w050_kd] epoch 3/12 loss 0.3251 (31s)
+10:58:42   [det_centernet/student_w050_kd] epoch 4/12 loss 0.2374 (40s)
+10:58:53   [det_centernet/student_w050_kd] epoch 5/12 loss 0.1902 (50s)
+10:59:04   [det_centernet/student_w050_kd] epoch 6/12 loss 0.1773 (61s)
+10:59:13   [det_centernet/student_w050_kd] epoch 7/12 loss 0.1709 (70s)
+10:59:23   [det_centernet/student_w050_kd] epoch 8/12 loss 0.1366 (80s)
+10:59:33   [det_centernet/student_w050_kd] epoch 9/12 loss 0.1243 (91s)
+10:59:43   [det_centernet/student_w050_kd] epoch 10/12 loss 0.1162 (101s)
+10:59:54   [det_centernet/student_w050_kd] epoch 11/12 loss 0.1109 (111s)
+11:00:03   [det_centernet/student_w050_kd] epoch 12/12 loss 0.1002 (120s)
+11:00:07    EXP-021 pytorch_fp32                       mAP50_95=  86.94  lat=1.594ms  b8=2330fps  mem=16.02734375
+11:00:10    EXP-021 ort_fp32                           mAP50_95=  86.94  lat=0.297ms  b8=4611fps  mem=11.2421875
+11:00:22 sensitivity: fp32=88.70 all-int8-sim=88.71 worst layer head.0.conv (-0.10)
+11:00:22    e2e naive: numpy pre + PyTorch eager FP32      2.778 ms  (360 FPS)  {'capture': 0.14276650017563952, 'preprocess': 0.0785605000146461, 'inference': 2.4103509997530637, 'postprocess': 0.1279660000363947}
+11:00:23    e2e opencv blob + ORT FP32                     1.018 ms  (982 FPS)  {'capture': 0.11744399989765952, 'preprocess': 0.03827599994110642, 'inference': 0.7412499999190914, 'postprocess': 0.1051040001129877}
+11:00:23    e2e uint8 resize+LUT + OpenVINO FP32           1.239 ms  (807 FPS)  {'capture': 0.11190899999746762, 'preprocess': 0.04590250000546803, 'inference': 0.9631764999085135, 'postprocess': 0.09851150002759823}
+11:00:23    e2e opencv blob + OpenVINO INT8                0.893 ms  (1119 FPS)  {'capture': 0.13964449999548378, 'preprocess': 0.0474535002012999, 'inference': 0.5746290000843146, 'postprocess': 0.11440200023571379}
+11:00:23 done det_centernet
+11:20:43 load baseline
+11:20:50   [det_centernet/structured50_longft] epoch 1/12 loss 1.1873 (7s)
+11:20:58   [det_centernet/structured50_longft] epoch 2/12 loss 0.3749 (15s)
+11:21:06   [det_centernet/structured50_longft] epoch 3/12 loss 0.2959 (23s)
+11:21:13   [det_centernet/structured50_longft] epoch 4/12 loss 0.2785 (30s)
+11:21:20   [det_centernet/structured50_longft] epoch 5/12 loss 0.2432 (37s)
+11:21:26   [det_centernet/structured50_longft] epoch 6/12 loss 0.2353 (43s)
+11:21:32   [det_centernet/structured50_longft] epoch 7/12 loss 0.2359 (49s)
+11:21:38   [det_centernet/structured50_longft] epoch 8/12 loss 0.2006 (55s)
+11:21:44   [det_centernet/structured50_longft] epoch 9/12 loss 0.1768 (61s)
+11:21:50   [det_centernet/structured50_longft] epoch 10/12 loss 0.1756 (67s)
+11:21:56   [det_centernet/structured50_longft] epoch 11/12 loss 0.1729 (73s)
+11:22:03   [det_centernet/structured50_longft] epoch 12/12 loss 0.1586 (80s)
+11:22:08    EXP-027 pytorch_fp32                       mAP50_95=  87.93  lat=1.235ms  b8=2566fps  mem=16.015625
+11:22:10    EXP-027 ort_fp32                           mAP50_95=  87.93  lat=0.316ms  b8=4656fps  mem=10.984375
+11:22:14   [det_centernet/structured70_longft] epoch 1/12 loss 5.8693 (4s)
+11:22:18   [det_centernet/structured70_longft] epoch 2/12 loss 1.7578 (8s)
+11:22:21   [det_centernet/structured70_longft] epoch 3/12 loss 0.6440 (11s)
+11:22:24   [det_centernet/structured70_longft] epoch 4/12 loss 0.4925 (14s)
+11:22:27   [det_centernet/structured70_longft] epoch 5/12 loss 0.4312 (17s)
+11:22:30   [det_centernet/structured70_longft] epoch 6/12 loss 0.4066 (20s)
+11:22:33   [det_centernet/structured70_longft] epoch 7/12 loss 0.3804 (23s)
+11:22:37   [det_centernet/structured70_longft] epoch 8/12 loss 0.3367 (27s)
+11:22:40   [det_centernet/structured70_longft] epoch 9/12 loss 0.3119 (30s)
+11:22:44   [det_centernet/structured70_longft] epoch 10/12 loss 0.3032 (34s)
+11:22:49   [det_centernet/structured70_longft] epoch 11/12 loss 0.2953 (38s)
+11:22:52   [det_centernet/structured70_longft] epoch 12/12 loss 0.2862 (42s)
+11:22:56    EXP-027 pytorch_fp32                       mAP50_95=  81.75  lat=0.722ms  b8=3151fps  mem=8.91015625
+11:22:59    EXP-027 ort_fp32                           mAP50_95=  81.75  lat=0.214ms  b8=6546fps  mem=9.98828125
