@@ -1,0 +1,60 @@
+{
+  "exp_id": "EXP-013",
+  "exp_name": "ptq_int8_openvino",
+  "task": "custom_cls",
+  "family": "custom",
+  "variant": "openvino_int8_nncf",
+  "backend": "openvino",
+  "precision": "int8",
+  "input": "64x64",
+  "primary_metric": "top1",
+  "higher_is_better": true,
+  "accuracy": 97.6,
+  "metrics": {
+    "top1": 97.6,
+    "macro_f1": 97.60918240875182
+  },
+  "latency_ms": 0.2599145000203862,
+  "latency_p90_ms": 0.3156379999609271,
+  "latency_p99_ms": 0.4105660499817536,
+  "fps": 3847.419054810585,
+  "throughput_b8_fps": 7691.5015639766,
+  "latency_b8_ms": 1.0401089999731994,
+  "size_mb": 0.3698434829711914,
+  "size_gzip_mb": 0.2651405334472656,
+  "memory_mb": 47.609375,
+  "model_path": "artifacts/custom_cls/ov_int8/model.xml",
+  "model_hash": "255e7990de8cf968",
+  "dataset_version": "synthetic-v2",
+  "dataset_fingerprint": "bb11188cf80a",
+  "validation_vs_fp32": {
+    "max_abs_err": 0.18774473667144775,
+    "mean_abs_err": 0.04287787855719216,
+    "rel_err": 0.009784008162958428,
+    "cosine": 0.9999422977215197
+  },
+  "notes": "NNCF PTQ, mixed preset",
+  "params": 294516,
+  "nonzero_params": 294516,
+  "macs": 54665856,
+  "timestamp": "2026-12-11T10:21:13",
+  "git_commit": "888867a",
+  "hardware": {
+    "device": "cpu",
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+    "logical_cores": 2,
+    "threads_used": 2,
+    "machine": "x86_64"
+  },
+  "software": {
+    "python": "3.13.18",
+    "torch": "2.15.0+cu132",
+    "onnx": "1.23.2",
+    "onnxruntime": "1.29.0",
+    "openvino": "2026.5.1-23908-ab249a03430-releases/2026/5.1",
+    "nncf": "3.5.0",
+    "torch_pruning": "1.6.0",
+    "numpy": "2.5.3",
+    "cv2": "5.0.0"
+  }
+}

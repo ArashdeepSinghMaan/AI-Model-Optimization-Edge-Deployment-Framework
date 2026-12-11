@@ -1,0 +1,60 @@
+{
+  "exp_id": "EXP-002",
+  "exp_name": "pytorch_bf16",
+  "task": "custom_cls",
+  "family": "custom",
+  "variant": "pytorch_bf16",
+  "backend": "pytorch",
+  "precision": "bf16",
+  "input": "64x64",
+  "primary_metric": "top1",
+  "higher_is_better": true,
+  "accuracy": 97.8,
+  "metrics": {
+    "top1": 97.8,
+    "macro_f1": 97.80741323331468
+  },
+  "latency_ms": 1.143953000109832,
+  "latency_p90_ms": 1.2646054000015283,
+  "latency_p99_ms": 2.045837920068152,
+  "fps": 874.1617880314918,
+  "throughput_b8_fps": 1952.3583085428968,
+  "latency_b8_ms": 4.097608499932903,
+  "size_mb": 1.149968147277832,
+  "size_gzip_mb": 1.0530786514282227,
+  "memory_mb": 16.171875,
+  "model_path": "artifacts/custom_cls/baseline.pt",
+  "model_hash": "53b766649454d4bb",
+  "dataset_version": "synthetic-v2",
+  "dataset_fingerprint": "bb11188cf80a",
+  "validation_vs_fp32": {
+    "max_abs_err": 0.0778656005859375,
+    "mean_abs_err": 0.01861054726759903,
+    "rel_err": 0.004246612764212195,
+    "cosine": 0.9999890102652514
+  },
+  "notes": "CPU analogue of FP16 autocast; speed depends on AVX512-BF16/AMX support",
+  "params": 294516,
+  "nonzero_params": 294516,
+  "macs": 54665856,
+  "timestamp": "2026-12-11T10:20:24",
+  "git_commit": "888867a",
+  "hardware": {
+    "device": "cpu",
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+    "logical_cores": 2,
+    "threads_used": 2,
+    "machine": "x86_64"
+  },
+  "software": {
+    "python": "3.13.18",
+    "torch": "2.15.0+cu132",
+    "onnx": "1.23.2",
+    "onnxruntime": "1.29.0",
+    "openvino": "2026.5.1-23908-ab249a03430-releases/2026/5.1",
+    "nncf": "3.5.0",
+    "torch_pruning": "1.6.0",
+    "numpy": "2.5.3",
+    "cv2": "5.0.0"
+  }
+}

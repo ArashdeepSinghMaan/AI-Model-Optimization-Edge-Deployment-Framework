@@ -1,0 +1,63 @@
+{
+  "exp_id": "EXP-015",
+  "exp_name": "unstructured_prune_50",
+  "task": "fan_kp",
+  "family": "fan",
+  "variant": "pytorch_fp32",
+  "backend": "pytorch",
+  "precision": "fp32",
+  "input": "64x64",
+  "primary_metric": "NME",
+  "higher_is_better": false,
+  "accuracy": 3.134870156645775,
+  "metrics": {
+    "NME": 3.134870156645775,
+    "PCK@0.2": 100.0,
+    "kp_err_px": 0.39049527049064636
+  },
+  "latency_ms": 2.5531270000556106,
+  "latency_p90_ms": 2.7086614000381815,
+  "latency_p99_ms": 3.3306900299521653,
+  "fps": 391.6765597552408,
+  "throughput_b8_fps": 838.3068507071328,
+  "latency_b8_ms": 9.543044999873018,
+  "size_mb": 1.815861701965332,
+  "size_gzip_mb": 1.006368637084961,
+  "memory_mb": 17.59765625,
+  "model_path": "artifacts/fan_kp/unstructured50.pt",
+  "model_hash": "69563f9160602fd8",
+  "dataset_version": "synthetic-v2",
+  "dataset_fingerprint": "d88c8165b6e3",
+  "validation_vs_fp32": {
+    "max_abs_err": 0.14679837226867676,
+    "mean_abs_err": 0.003837013229918339,
+    "rel_err": 0.3607463615303219,
+    "cosine": 0.9927567361496643
+  },
+  "notes": "global L1 unstructured 50% + fine-tune; dense kernels -> no speed-up expected",
+  "params": 467253,
+  "nonzero_params": 234253,
+  "macs": 111443968,
+  "sparsity": 0.5,
+  "acc_before_ft": 4.477216303348541,
+  "timestamp": "2026-12-11T11:06:05",
+  "git_commit": "888867a",
+  "hardware": {
+    "device": "cpu",
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+    "logical_cores": 2,
+    "threads_used": 2,
+    "machine": "x86_64"
+  },
+  "software": {
+    "python": "3.13.18",
+    "torch": "2.15.0+cu132",
+    "onnx": "1.23.2",
+    "onnxruntime": "1.29.0",
+    "openvino": "2026.5.1-23908-ab249a03430-releases/2026/5.1",
+    "nncf": "3.5.0",
+    "torch_pruning": "1.6.0",
+    "numpy": "2.5.3",
+    "cv2": "5.0.0"
+  }
+}

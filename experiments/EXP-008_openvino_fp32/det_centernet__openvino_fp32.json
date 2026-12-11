@@ -1,0 +1,63 @@
+{
+  "exp_id": "EXP-008",
+  "exp_name": "openvino_fp32",
+  "task": "det_centernet",
+  "family": "object_detection",
+  "variant": "openvino_fp32",
+  "backend": "openvino",
+  "precision": "fp32",
+  "input": "64x64",
+  "primary_metric": "mAP50_95",
+  "higher_is_better": true,
+  "accuracy": 88.69934663883534,
+  "metrics": {
+    "mAP50": 99.79966954965022,
+    "mAP50_95": 88.69934663883534,
+    "precision": 98.94566098945661,
+    "recall": 99.26769731489016,
+    "f1": 99.10641754670999
+  },
+  "latency_ms": 1.1189830001967493,
+  "latency_p90_ms": 1.3442156001019612,
+  "latency_p99_ms": 1.5762736498754744,
+  "fps": 893.6686257290515,
+  "throughput_b8_fps": 1256.5274637843984,
+  "latency_b8_ms": 6.366753000293102,
+  "size_mb": 1.8508129119873047,
+  "size_gzip_mb": 1.6841850280761719,
+  "memory_mb": 47.171875,
+  "model_path": "artifacts/det_centernet/ov_fp32/model.xml",
+  "model_hash": "1e7e6d792dc07eef",
+  "dataset_version": "synthetic-v2",
+  "dataset_fingerprint": "dcb0db436127",
+  "validation_vs_fp32": {
+    "max_abs_err": 2.205371856689453e-06,
+    "mean_abs_err": 7.106530536954425e-08,
+    "rel_err": 3.23583861651612e-07,
+    "cosine": 0.9999999999999705
+  },
+  "notes": "",
+  "params": 476888,
+  "nonzero_params": 476888,
+  "macs": 92471296,
+  "timestamp": "2026-12-11T10:52:18",
+  "git_commit": "888867a",
+  "hardware": {
+    "device": "cpu",
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+    "logical_cores": 2,
+    "threads_used": 2,
+    "machine": "x86_64"
+  },
+  "software": {
+    "python": "3.13.18",
+    "torch": "2.15.0+cu132",
+    "onnx": "1.23.2",
+    "onnxruntime": "1.29.0",
+    "openvino": "2026.5.1-23908-ab249a03430-releases/2026/5.1",
+    "nncf": "3.5.0",
+    "torch_pruning": "1.6.0",
+    "numpy": "2.5.3",
+    "cv2": "5.0.0"
+  }
+}

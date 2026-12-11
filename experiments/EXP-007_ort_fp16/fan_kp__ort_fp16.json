@@ -1,0 +1,61 @@
+{
+  "exp_id": "EXP-007",
+  "exp_name": "ort_fp16",
+  "task": "fan_kp",
+  "family": "fan",
+  "variant": "ort_fp16",
+  "backend": "onnxruntime",
+  "precision": "fp16",
+  "input": "64x64",
+  "primary_metric": "NME",
+  "higher_is_better": false,
+  "accuracy": 3.1490135937929153,
+  "metrics": {
+    "NME": 3.1490135937929153,
+    "PCK@0.2": 100.0,
+    "kp_err_px": 0.39228466153144836
+  },
+  "latency_ms": 1.0853285000393953,
+  "latency_p90_ms": 1.224053499981892,
+  "latency_p99_ms": 1.4651890499862912,
+  "fps": 921.3800245397609,
+  "throughput_b8_fps": 1160.707329233758,
+  "latency_b8_ms": 6.89234900005431,
+  "size_mb": 0.8971548080444336,
+  "size_gzip_mb": 0.8187503814697266,
+  "memory_mb": 15.82421875,
+  "model_path": "artifacts/fan_kp/model_fp16.onnx",
+  "model_hash": "db7b474e0dbd57c0",
+  "dataset_version": "synthetic-v2",
+  "dataset_fingerprint": "d88c8165b6e3",
+  "validation_vs_fp32": {
+    "max_abs_err": 0.0006437525153160095,
+    "mean_abs_err": 5.576067353548666e-05,
+    "rel_err": 0.005242478690863162,
+    "cosine": 0.9999991392883958
+  },
+  "notes": "FP16 weights+activations; CPU EP lacks most FP16 kernels -> Cast overhead",
+  "params": 467253,
+  "nonzero_params": 467253,
+  "macs": 111443968,
+  "timestamp": "2026-12-11T11:04:01",
+  "git_commit": "888867a",
+  "hardware": {
+    "device": "cpu",
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+    "logical_cores": 2,
+    "threads_used": 2,
+    "machine": "x86_64"
+  },
+  "software": {
+    "python": "3.13.18",
+    "torch": "2.15.0+cu132",
+    "onnx": "1.23.2",
+    "onnxruntime": "1.29.0",
+    "openvino": "2026.5.1-23908-ab249a03430-releases/2026/5.1",
+    "nncf": "3.5.0",
+    "torch_pruning": "1.6.0",
+    "numpy": "2.5.3",
+    "cv2": "5.0.0"
+  }
+}

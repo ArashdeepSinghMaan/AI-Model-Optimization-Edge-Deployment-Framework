@@ -1,0 +1,61 @@
+{
+  "exp_id": "EXP-014",
+  "exp_name": "qat_int8",
+  "task": "fan_kp",
+  "family": "fan",
+  "variant": "openvino_int8_qat",
+  "backend": "openvino",
+  "precision": "int8",
+  "input": "64x64",
+  "primary_metric": "NME",
+  "higher_is_better": false,
+  "accuracy": 3.137195110321045,
+  "metrics": {
+    "NME": 3.137195110321045,
+    "PCK@0.2": 100.0,
+    "kp_err_px": 0.39084288477897644
+  },
+  "latency_ms": 0.3877619997183501,
+  "latency_p90_ms": 0.44629499980146653,
+  "latency_p99_ms": 0.5862009200245665,
+  "fps": 2578.9014929940204,
+  "throughput_b8_fps": 6516.509984609579,
+  "latency_b8_ms": 1.2276510001356655,
+  "size_mb": 0.5575780868530273,
+  "size_gzip_mb": 0.44521141052246094,
+  "memory_mb": 48.71484375,
+  "model_path": "artifacts/fan_kp/qat_ov_int8/model.xml",
+  "model_hash": "53d432fe42dbd4b2",
+  "dataset_version": "synthetic-v2",
+  "dataset_fingerprint": "d88c8165b6e3",
+  "validation_vs_fp32": {
+    "max_abs_err": 0.08128852024674416,
+    "mean_abs_err": 0.005353902024366142,
+    "rel_err": 0.503360441976119,
+    "cosine": 0.9914328514789744
+  },
+  "notes": "",
+  "params": 467253,
+  "nonzero_params": 467253,
+  "macs": 111443968,
+  "timestamp": "2026-12-11T11:05:23",
+  "git_commit": "888867a",
+  "hardware": {
+    "device": "cpu",
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+    "logical_cores": 2,
+    "threads_used": 2,
+    "machine": "x86_64"
+  },
+  "software": {
+    "python": "3.13.18",
+    "torch": "2.15.0+cu132",
+    "onnx": "1.23.2",
+    "onnxruntime": "1.29.0",
+    "openvino": "2026.5.1-23908-ab249a03430-releases/2026/5.1",
+    "nncf": "3.5.0",
+    "torch_pruning": "1.6.0",
+    "numpy": "2.5.3",
+    "cv2": "5.0.0"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "exp_id": "EXP-009",
+  "exp_name": "openvino_fp16_ir",
+  "task": "seg_unet",
+  "family": "semantic_segmentation",
+  "variant": "openvino_fp16ir",
+  "backend": "openvino",
+  "precision": "fp32",
+  "input": "64x64",
+  "primary_metric": "mIoU",
+  "higher_is_better": true,
+  "accuracy": 98.15219517229107,
+  "metrics": {
+    "pixel_acc": 99.7931640625,
+    "mIoU": 98.15219517229107,
+    "dice": 99.06549240561586,
+    "precision": 99.07607320066465,
+    "recall": 99.05672529639259
+  },
+  "latency_ms": 1.6580349997639132,
+  "latency_p90_ms": 1.9261433999417932,
+  "latency_p99_ms": 3.0388713799584357,
+  "fps": 603.123577091189,
+  "throughput_b8_fps": 793.3980554279085,
+  "latency_b8_ms": 10.083211000164738,
+  "size_mb": 0.9882373809814453,
+  "size_gzip_mb": 0.8592758178710938,
+  "memory_mb": 45.57421875,
+  "model_path": "artifacts/seg_unet/ov_fp16/model.xml",
+  "model_hash": "b98d21e77209a76d",
+  "dataset_version": "synthetic-v2",
+  "dataset_fingerprint": "dcb0db436127",
+  "validation_vs_fp32": {
+    "max_abs_err": 0.18364667892456055,
+    "mean_abs_err": 0.0010323031848766817,
+    "rel_err": 0.0004036766186076888,
+    "cosine": 0.9999988275664481
+  },
+  "notes": "FP16-compressed weights in IR, executed at f32 on this CPU",
+  "params": 488069,
+  "nonzero_params": 488069,
+  "macs": 169148416,
+  "timestamp": "2026-12-11T10:33:11",
+  "git_commit": "888867a",
+  "hardware": {
+    "device": "cpu",
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+    "logical_cores": 2,
+    "threads_used": 2,
+    "machine": "x86_64"
+  },
+  "software": {
+    "python": "3.13.18",
+    "torch": "2.15.0+cu132",
+    "onnx": "1.23.2",
+    "onnxruntime": "1.29.0",
+    "openvino": "2026.5.1-23908-ab249a03430-releases/2026/5.1",
+    "nncf": "3.5.0",
+    "torch_pruning": "1.6.0",
+    "numpy": "2.5.3",
+    "cv2": "5.0.0"
+  }
+}

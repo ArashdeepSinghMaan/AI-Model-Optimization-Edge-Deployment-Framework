@@ -1,0 +1,60 @@
+{
+  "exp_id": "EXP-007",
+  "exp_name": "ort_fp16",
+  "task": "custom_cls",
+  "family": "custom",
+  "variant": "ort_fp16",
+  "backend": "onnxruntime",
+  "precision": "fp16",
+  "input": "64x64",
+  "primary_metric": "top1",
+  "higher_is_better": true,
+  "accuracy": 97.8,
+  "metrics": {
+    "top1": 97.8,
+    "macro_f1": 97.80741323331468
+  },
+  "latency_ms": 0.4248935000532583,
+  "latency_p90_ms": 0.4554778999136034,
+  "latency_p99_ms": 0.737782170026552,
+  "fps": 2353.5309433414604,
+  "throughput_b8_fps": 2627.899887468458,
+  "latency_b8_ms": 3.0442560000665253,
+  "size_mb": 0.5660333633422852,
+  "size_gzip_mb": 0.5196533203125,
+  "memory_mb": 15.08984375,
+  "model_path": "artifacts/custom_cls/model_fp16.onnx",
+  "model_hash": "d85aa888d2ae42a9",
+  "dataset_version": "synthetic-v2",
+  "dataset_fingerprint": "bb11188cf80a",
+  "validation_vs_fp32": {
+    "max_abs_err": 0.03791046142578125,
+    "mean_abs_err": 0.005567571526626125,
+    "rel_err": 0.001270425848883977,
+    "cosine": 0.9999989228845423
+  },
+  "notes": "FP16 weights+activations; CPU EP lacks most FP16 kernels -> Cast overhead",
+  "params": 294516,
+  "nonzero_params": 294516,
+  "macs": 54665856,
+  "timestamp": "2026-12-11T10:20:52",
+  "git_commit": "888867a",
+  "hardware": {
+    "device": "cpu",
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+    "logical_cores": 2,
+    "threads_used": 2,
+    "machine": "x86_64"
+  },
+  "software": {
+    "python": "3.13.18",
+    "torch": "2.15.0+cu132",
+    "onnx": "1.23.2",
+    "onnxruntime": "1.29.0",
+    "openvino": "2026.5.1-23908-ab249a03430-releases/2026/5.1",
+    "nncf": "3.5.0",
+    "torch_pruning": "1.6.0",
+    "numpy": "2.5.3",
+    "cv2": "5.0.0"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "exp_id": "EXP-021",
+  "exp_name": "width_0.5_kd",
+  "task": "custom_cls",
+  "family": "custom",
+  "variant": "ort_fp32",
+  "backend": "onnxruntime",
+  "precision": "fp32",
+  "input": "64x64",
+  "primary_metric": "top1",
+  "higher_is_better": true,
+  "accuracy": 96.8,
+  "metrics": {
+    "top1": 96.8,
+    "macro_f1": 96.8109036713219
+  },
+  "latency_ms": 0.2620200000365003,
+  "latency_p90_ms": 0.31276119993890467,
+  "latency_p99_ms": 0.3730253399226054,
+  "fps": 3816.502556525061,
+  "throughput_b8_fps": 5837.515670038931,
+  "latency_b8_ms": 1.3704460000099061,
+  "size_mb": 0.28542232513427734,
+  "size_gzip_mb": 0.26262664794921875,
+  "memory_mb": 10.890625,
+  "model_path": "artifacts/custom_cls/student_w050_kd.onnx",
+  "model_hash": "156379b1c88d8a95",
+  "dataset_version": "synthetic-v2",
+  "dataset_fingerprint": "bb11188cf80a",
+  "validation_vs_fp32": {
+    "max_abs_err": 7.69985818862915,
+    "mean_abs_err": 1.2479897170851473,
+    "rel_err": 0.2847701889673165,
+    "cosine": 0.9473175945507618
+  },
+  "notes": "",
+  "params": 74108,
+  "nonzero_params": 74108,
+  "macs": 14356800,
+  "timestamp": "2026-12-11T10:27:19",
+  "git_commit": "888867a",
+  "hardware": {
+    "device": "cpu",
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+    "logical_cores": 2,
+    "threads_used": 2,
+    "machine": "x86_64"
+  },
+  "software": {
+    "python": "3.13.18",
+    "torch": "2.15.0+cu132",
+    "onnx": "1.23.2",
+    "onnxruntime": "1.29.0",
+    "openvino": "2026.5.1-23908-ab249a03430-releases/2026/5.1",
+    "nncf": "3.5.0",
+    "torch_pruning": "1.6.0",
+    "numpy": "2.5.3",
+    "cv2": "5.0.0"
+  }
+}
