@@ -1,0 +1,11 @@
+# Jetson Orin (JetPack 6, L4T r36). TensorRT + CUDA come from the base image.
+#   docker build -f deployment/docker/Dockerfile.jetson -t amo-orin .
+#   docker run --rm -it --runtime nvidia --network host -v $PWD:/work amo-orin
+FROM nvcr.io/nvidia/l4t-jetpack:r36.4.0
+RUN apt-get update && apt-get install -y --no-install-recommends python3-pip python3-opencv git && rm -rf /var/lib/apt/lists/*
+WORKDIR /work
+COPY requirements-jetson.txt .
+RUN pip3 install --no-cache-dir -r requirements-jetson.txt
+ENV AMO_THREADS=6
+COPY . .
+CMD ["bash"]
