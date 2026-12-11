@@ -1,0 +1,63 @@
+{
+  "exp_id": "EXP-012",
+  "exp_name": "ptq_int8_ort_percentile",
+  "task": "det_centernet",
+  "family": "object_detection",
+  "variant": "ort_int8_percentile",
+  "backend": "onnxruntime",
+  "precision": "int8",
+  "input": "64x64",
+  "primary_metric": "mAP50_95",
+  "higher_is_better": true,
+  "accuracy": 87.1306143844334,
+  "metrics": {
+    "mAP50": 99.72800788151307,
+    "mAP50_95": 87.1306143844334,
+    "precision": 98.46650524616626,
+    "recall": 99.26769731489016,
+    "f1": 98.86547811993516
+  },
+  "latency_ms": 0.34857299988289014,
+  "latency_p90_ms": 0.4002789999503875,
+  "latency_p99_ms": 0.47730114027217535,
+  "fps": 2868.8395266872917,
+  "throughput_b8_fps": 3636.9025596734105,
+  "latency_b8_ms": 2.199673999712104,
+  "size_mb": 0.48509788513183594,
+  "size_gzip_mb": 0.43731689453125,
+  "memory_mb": 11.1015625,
+  "model_path": "artifacts/det_centernet/model_int8_percentile.onnx",
+  "model_hash": "9f0b34df1079bd4a",
+  "dataset_version": "synthetic-v2",
+  "dataset_fingerprint": "dcb0db436127",
+  "validation_vs_fp32": {
+    "max_abs_err": 0.29107165336608887,
+    "mean_abs_err": 0.015843263443981202,
+    "rel_err": 0.07213962340284716,
+    "cosine": 0.999422356269854
+  },
+  "notes": "static QDQ, per-channel weights, percentile calibration, 256 train images",
+  "params": 476888,
+  "nonzero_params": 476888,
+  "macs": 92471296,
+  "timestamp": "2026-12-11T10:52:34",
+  "git_commit": "888867a",
+  "hardware": {
+    "device": "cpu",
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+    "logical_cores": 2,
+    "threads_used": 2,
+    "machine": "x86_64"
+  },
+  "software": {
+    "python": "3.13.18",
+    "torch": "2.15.0+cu132",
+    "onnx": "1.23.2",
+    "onnxruntime": "1.29.0",
+    "openvino": "2026.5.1-23908-ab249a03430-releases/2026/5.1",
+    "nncf": "3.5.0",
+    "torch_pruning": "1.6.0",
+    "numpy": "2.5.3",
+    "cv2": "5.0.0"
+  }
+}

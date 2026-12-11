@@ -1,0 +1,61 @@
+{
+  "exp_id": "EXP-011",
+  "exp_name": "ptq_int8_ort_entropy",
+  "task": "fan_kp",
+  "family": "fan",
+  "variant": "ort_int8_entropy",
+  "backend": "onnxruntime",
+  "precision": "int8",
+  "input": "64x64",
+  "primary_metric": "NME",
+  "higher_is_better": false,
+  "accuracy": 3.1480345875024796,
+  "metrics": {
+    "NME": 3.1480345875024796,
+    "PCK@0.2": 100.0,
+    "kp_err_px": 0.39215990900993347
+  },
+  "latency_ms": 0.5317955001373775,
+  "latency_p90_ms": 0.6146109999463079,
+  "latency_p99_ms": 0.832800449779824,
+  "fps": 1880.4220790542083,
+  "throughput_b8_fps": 2610.190411831012,
+  "latency_b8_ms": 3.0649104999156407,
+  "size_mb": 0.47360706329345703,
+  "size_gzip_mb": 0.4443540573120117,
+  "memory_mb": 11.0859375,
+  "model_path": "artifacts/fan_kp/model_int8_entropy.onnx",
+  "model_hash": "314004c812439de3",
+  "dataset_version": "synthetic-v2",
+  "dataset_fingerprint": "d88c8165b6e3",
+  "validation_vs_fp32": {
+    "max_abs_err": 0.03978219337295741,
+    "mean_abs_err": 0.006113132317115904,
+    "rel_err": 0.5747413701255136,
+    "cosine": 0.9901885868903066
+  },
+  "notes": "static QDQ, per-channel weights, entropy calibration, 256 train images",
+  "params": 467253,
+  "nonzero_params": 467253,
+  "macs": 111443968,
+  "timestamp": "2026-12-11T11:04:17",
+  "git_commit": "888867a",
+  "hardware": {
+    "device": "cpu",
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+    "logical_cores": 2,
+    "threads_used": 2,
+    "machine": "x86_64"
+  },
+  "software": {
+    "python": "3.13.18",
+    "torch": "2.15.0+cu132",
+    "onnx": "1.23.2",
+    "onnxruntime": "1.29.0",
+    "openvino": "2026.5.1-23908-ab249a03430-releases/2026/5.1",
+    "nncf": "3.5.0",
+    "torch_pruning": "1.6.0",
+    "numpy": "2.5.3",
+    "cv2": "5.0.0"
+  }
+}

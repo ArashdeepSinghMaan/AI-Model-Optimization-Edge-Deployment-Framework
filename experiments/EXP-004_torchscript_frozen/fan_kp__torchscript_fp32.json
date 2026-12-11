@@ -1,0 +1,61 @@
+{
+  "exp_id": "EXP-004",
+  "exp_name": "torchscript_frozen",
+  "task": "fan_kp",
+  "family": "fan",
+  "variant": "torchscript_fp32",
+  "backend": "torchscript",
+  "precision": "fp32",
+  "input": "64x64",
+  "primary_metric": "NME",
+  "higher_is_better": false,
+  "accuracy": 3.1490135937929153,
+  "metrics": {
+    "NME": 3.1490135937929153,
+    "PCK@0.2": 100.0,
+    "kp_err_px": 0.39228466153144836
+  },
+  "latency_ms": 2.5378089999321674,
+  "latency_p90_ms": 3.1535948000055214,
+  "latency_p99_ms": 4.69852739994166,
+  "fps": 394.0406862875531,
+  "throughput_b8_fps": 871.2028419904038,
+  "latency_b8_ms": 9.182706500041604,
+  "size_mb": 1.7890958786010742,
+  "size_gzip_mb": 1.6519384384155273,
+  "memory_mb": 22.16015625,
+  "model_path": "artifacts/fan_kp/torchscript.pt",
+  "model_hash": "f517b063706b974e",
+  "dataset_version": "synthetic-v2",
+  "dataset_fingerprint": "d88c8165b6e3",
+  "validation_vs_fp32": {
+    "max_abs_err": 1.5674158930778503e-06,
+    "mean_abs_err": 3.075964128015332e-08,
+    "rel_err": 2.891944335054942e-06,
+    "cosine": 0.9999999999992207
+  },
+  "notes": "",
+  "params": 467253,
+  "nonzero_params": 467253,
+  "macs": 111443968,
+  "timestamp": "2026-12-11T11:03:42",
+  "git_commit": "888867a",
+  "hardware": {
+    "device": "cpu",
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+    "logical_cores": 2,
+    "threads_used": 2,
+    "machine": "x86_64"
+  },
+  "software": {
+    "python": "3.13.18",
+    "torch": "2.15.0+cu132",
+    "onnx": "1.23.2",
+    "onnxruntime": "1.29.0",
+    "openvino": "2026.5.1-23908-ab249a03430-releases/2026/5.1",
+    "nncf": "3.5.0",
+    "torch_pruning": "1.6.0",
+    "numpy": "2.5.3",
+    "cv2": "5.0.0"
+  }
+}

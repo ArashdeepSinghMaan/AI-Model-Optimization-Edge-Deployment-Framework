@@ -1,0 +1,61 @@
+{
+  "exp_id": "EXP-012",
+  "exp_name": "ptq_int8_ort_percentile",
+  "task": "fan_kp",
+  "family": "fan",
+  "variant": "ort_int8_percentile",
+  "backend": "onnxruntime",
+  "precision": "int8",
+  "input": "64x64",
+  "primary_metric": "NME",
+  "higher_is_better": false,
+  "accuracy": 3.152092918753624,
+  "metrics": {
+    "NME": 3.152092918753624,
+    "PCK@0.2": 100.0,
+    "kp_err_px": 0.3927675783634186
+  },
+  "latency_ms": 0.49820499998531886,
+  "latency_p90_ms": 0.5905171998165315,
+  "latency_p99_ms": 0.8794231997853786,
+  "fps": 2007.2058691291097,
+  "throughput_b8_fps": 2067.6643147121767,
+  "latency_b8_ms": 3.8690999999744236,
+  "size_mb": 0.47360706329345703,
+  "size_gzip_mb": 0.44438648223876953,
+  "memory_mb": 11.07421875,
+  "model_path": "artifacts/fan_kp/model_int8_percentile.onnx",
+  "model_hash": "bd4357c13f826d9a",
+  "dataset_version": "synthetic-v2",
+  "dataset_fingerprint": "d88c8165b6e3",
+  "validation_vs_fp32": {
+    "max_abs_err": 0.0886872410774231,
+    "mean_abs_err": 0.004927678062859504,
+    "rel_err": 0.4632879339869213,
+    "cosine": 0.9933945918110338
+  },
+  "notes": "static QDQ, per-channel weights, percentile calibration, 256 train images",
+  "params": 467253,
+  "nonzero_params": 467253,
+  "macs": 111443968,
+  "timestamp": "2026-12-11T11:04:22",
+  "git_commit": "888867a",
+  "hardware": {
+    "device": "cpu",
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+    "logical_cores": 2,
+    "threads_used": 2,
+    "machine": "x86_64"
+  },
+  "software": {
+    "python": "3.13.18",
+    "torch": "2.15.0+cu132",
+    "onnx": "1.23.2",
+    "onnxruntime": "1.29.0",
+    "openvino": "2026.5.1-23908-ab249a03430-releases/2026/5.1",
+    "nncf": "3.5.0",
+    "torch_pruning": "1.6.0",
+    "numpy": "2.5.3",
+    "cv2": "5.0.0"
+  }
+}

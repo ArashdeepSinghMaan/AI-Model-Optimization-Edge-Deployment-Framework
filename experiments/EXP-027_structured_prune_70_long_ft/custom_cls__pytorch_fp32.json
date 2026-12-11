@@ -1,0 +1,62 @@
+{
+  "exp_id": "EXP-027",
+  "exp_name": "structured_prune_70_long_ft",
+  "task": "custom_cls",
+  "family": "custom",
+  "variant": "pytorch_fp32",
+  "backend": "pytorch",
+  "precision": "fp32",
+  "input": "64x64",
+  "primary_metric": "top1",
+  "higher_is_better": true,
+  "accuracy": 93.8,
+  "metrics": {
+    "top1": 93.8,
+    "macro_f1": 93.82159837069408
+  },
+  "latency_ms": 0.6091434997870238,
+  "latency_p90_ms": 1.209605099938926,
+  "latency_p99_ms": 1.5177536702503853,
+  "fps": 1641.649299959094,
+  "throughput_b8_fps": 3368.199814804578,
+  "latency_b8_ms": 2.3751560001983307,
+  "size_mb": 0.10709857940673828,
+  "size_gzip_mb": 0.0854330062866211,
+  "memory_mb": 8.6640625,
+  "model_path": "artifacts/custom_cls/structured70_longft.pt",
+  "model_hash": "61875613bad52ef7",
+  "dataset_version": "synthetic-v2",
+  "dataset_fingerprint": "bb11188cf80a",
+  "validation_vs_fp32": {
+    "max_abs_err": 8.184452295303345,
+    "mean_abs_err": 2.508437093900284,
+    "rel_err": 0.5723830056156409,
+    "cosine": 0.9289642092107311
+  },
+  "notes": "70% channel pruning + 8-epoch fine-tune",
+  "params": 21824,
+  "nonzero_params": 21824,
+  "macs": 4130228,
+  "prune_ratio": 0.7,
+  "finetune_epochs": 8,
+  "timestamp": "2026-12-11T11:16:16",
+  "git_commit": "9be0328",
+  "hardware": {
+    "device": "cpu",
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+    "logical_cores": 2,
+    "threads_used": 2,
+    "machine": "x86_64"
+  },
+  "software": {
+    "python": "3.13.18",
+    "torch": "2.15.0+cu132",
+    "onnx": "1.23.2",
+    "onnxruntime": "1.29.0",
+    "openvino": "2026.5.1-23908-ab249a03430-releases/2026/5.1",
+    "nncf": "3.5.0",
+    "torch_pruning": "1.6.0",
+    "numpy": "2.5.3",
+    "cv2": "5.0.0"
+  }
+}

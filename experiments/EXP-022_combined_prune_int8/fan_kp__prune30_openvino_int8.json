@@ -1,0 +1,63 @@
+{
+  "exp_id": "EXP-022",
+  "exp_name": "combined_prune_int8",
+  "task": "fan_kp",
+  "family": "fan",
+  "variant": "prune30_openvino_int8",
+  "backend": "openvino",
+  "precision": "int8",
+  "input": "64x64",
+  "primary_metric": "NME",
+  "higher_is_better": false,
+  "accuracy": 9.800629317760468,
+  "metrics": {
+    "NME": 9.800629317760468,
+    "PCK@0.2": 93.67999999999999,
+    "kp_err_px": 1.2338236570358276
+  },
+  "latency_ms": 0.4678185000557278,
+  "latency_p90_ms": 0.6114040002103138,
+  "latency_p99_ms": 0.7964872999764337,
+  "fps": 2137.5811343093046,
+  "throughput_b8_fps": 6008.20495398493,
+  "latency_b8_ms": 1.3315125002009154,
+  "size_mb": 0.31793880462646484,
+  "size_gzip_mb": 0.2109842300415039,
+  "memory_mb": 49.71484375,
+  "model_path": "artifacts/fan_kp/structured30_ov_int8/model.xml",
+  "model_hash": "aec936119f8fca46",
+  "dataset_version": "synthetic-v2",
+  "dataset_fingerprint": "d88c8165b6e3",
+  "validation_vs_fp32": {
+    "max_abs_err": 0.8190574496984482,
+    "mean_abs_err": 0.01788839750340013,
+    "rel_err": 1.681822273283387,
+    "cosine": 0.6862172070519715
+  },
+  "notes": "structured pruning + fine-tune -> NNCF INT8",
+  "params": 217305,
+  "nonzero_params": 217305,
+  "macs": 49567744,
+  "prune_ratio": 0.3,
+  "acc_before_ft": 98.31154346466064,
+  "timestamp": "2026-12-11T11:07:25",
+  "git_commit": "888867a",
+  "hardware": {
+    "device": "cpu",
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+    "logical_cores": 2,
+    "threads_used": 2,
+    "machine": "x86_64"
+  },
+  "software": {
+    "python": "3.13.18",
+    "torch": "2.15.0+cu132",
+    "onnx": "1.23.2",
+    "onnxruntime": "1.29.0",
+    "openvino": "2026.5.1-23908-ab249a03430-releases/2026/5.1",
+    "nncf": "3.5.0",
+    "torch_pruning": "1.6.0",
+    "numpy": "2.5.3",
+    "cv2": "5.0.0"
+  }
+}

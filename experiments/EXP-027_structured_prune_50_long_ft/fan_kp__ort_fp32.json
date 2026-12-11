@@ -1,0 +1,63 @@
+{
+  "exp_id": "EXP-027",
+  "exp_name": "structured_prune_50_long_ft",
+  "task": "fan_kp",
+  "family": "fan",
+  "variant": "ort_fp32",
+  "backend": "onnxruntime",
+  "precision": "fp32",
+  "input": "64x64",
+  "primary_metric": "NME",
+  "higher_is_better": false,
+  "accuracy": 3.8698669523000717,
+  "metrics": {
+    "NME": 3.8698669523000717,
+    "PCK@0.2": 100.0,
+    "kp_err_px": 0.48146846890449524
+  },
+  "latency_ms": 0.40008799987845123,
+  "latency_p90_ms": 0.45950260009703936,
+  "latency_p99_ms": 0.6254722802077588,
+  "fps": 2499.4501217327315,
+  "throughput_b8_fps": 3518.9336234418856,
+  "latency_b8_ms": 2.2734159992978675,
+  "size_mb": 0.45070457458496094,
+  "size_gzip_mb": 0.4146289825439453,
+  "memory_mb": 10.85546875,
+  "model_path": "artifacts/fan_kp/structured50_longft.onnx",
+  "model_hash": "c0f2d924157966be",
+  "dataset_version": "synthetic-v2",
+  "dataset_fingerprint": "d88c8165b6e3",
+  "validation_vs_fp32": {
+    "max_abs_err": 0.7024425864219666,
+    "mean_abs_err": 0.010892904384941745,
+    "rel_err": 1.0241235533735846,
+    "cosine": 0.8974166132468636
+  },
+  "notes": "",
+  "params": 117277,
+  "nonzero_params": 117277,
+  "macs": 28590080,
+  "prune_ratio": 0.5,
+  "finetune_epochs": 10,
+  "timestamp": "2026-12-11T11:24:22",
+  "git_commit": "9be0328",
+  "hardware": {
+    "device": "cpu",
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+    "logical_cores": 2,
+    "threads_used": 2,
+    "machine": "x86_64"
+  },
+  "software": {
+    "python": "3.13.18",
+    "torch": "2.15.0+cu132",
+    "onnx": "1.23.2",
+    "onnxruntime": "1.29.0",
+    "openvino": "2026.5.1-23908-ab249a03430-releases/2026/5.1",
+    "nncf": "3.5.0",
+    "torch_pruning": "1.6.0",
+    "numpy": "2.5.3",
+    "cv2": "5.0.0"
+  }
+}

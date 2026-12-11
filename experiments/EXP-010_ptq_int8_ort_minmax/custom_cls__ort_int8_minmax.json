@@ -1,0 +1,60 @@
+{
+  "exp_id": "EXP-010",
+  "exp_name": "ptq_int8_ort_minmax",
+  "task": "custom_cls",
+  "family": "custom",
+  "variant": "ort_int8_minmax",
+  "backend": "onnxruntime",
+  "precision": "int8",
+  "input": "64x64",
+  "primary_metric": "top1",
+  "higher_is_better": true,
+  "accuracy": 97.5,
+  "metrics": {
+    "top1": 97.5,
+    "macro_f1": 97.51002985842942
+  },
+  "latency_ms": 0.2602700000124969,
+  "latency_p90_ms": 0.31389549997129507,
+  "latency_p99_ms": 0.38759655001285886,
+  "fps": 3842.163906527778,
+  "throughput_b8_fps": 4893.675719785143,
+  "latency_b8_ms": 1.6347629998563207,
+  "size_mb": 0.3035097122192383,
+  "size_gzip_mb": 0.26313304901123047,
+  "memory_mb": 10.62890625,
+  "model_path": "artifacts/custom_cls/model_int8_minmax.onnx",
+  "model_hash": "4a9e77384bac4bcb",
+  "dataset_version": "synthetic-v2",
+  "dataset_fingerprint": "bb11188cf80a",
+  "validation_vs_fp32": {
+    "max_abs_err": 0.22317719459533691,
+    "mean_abs_err": 0.0537950212310534,
+    "rel_err": 0.012275115853717156,
+    "cosine": 0.9999199567043595
+  },
+  "notes": "static QDQ, per-channel weights, minmax calibration, 256 train images",
+  "params": 294516,
+  "nonzero_params": 294516,
+  "macs": 54665856,
+  "timestamp": "2026-12-11T10:21:01",
+  "git_commit": "888867a",
+  "hardware": {
+    "device": "cpu",
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+    "logical_cores": 2,
+    "threads_used": 2,
+    "machine": "x86_64"
+  },
+  "software": {
+    "python": "3.13.18",
+    "torch": "2.15.0+cu132",
+    "onnx": "1.23.2",
+    "onnxruntime": "1.29.0",
+    "openvino": "2026.5.1-23908-ab249a03430-releases/2026/5.1",
+    "nncf": "3.5.0",
+    "torch_pruning": "1.6.0",
+    "numpy": "2.5.3",
+    "cv2": "5.0.0"
+  }
+}

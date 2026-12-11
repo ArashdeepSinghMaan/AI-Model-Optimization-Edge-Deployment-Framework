@@ -1,0 +1,63 @@
+{
+  "exp_id": "EXP-011",
+  "exp_name": "ptq_int8_ort_entropy",
+  "task": "seg_unet",
+  "family": "semantic_segmentation",
+  "variant": "ort_int8_entropy",
+  "backend": "onnxruntime",
+  "precision": "int8",
+  "input": "64x64",
+  "primary_metric": "mIoU",
+  "higher_is_better": true,
+  "accuracy": 98.13679065081485,
+  "metrics": {
+    "pixel_acc": 99.7916015625,
+    "mIoU": 98.13679065081485,
+    "dice": 99.0576137277826,
+    "precision": 99.05716438668593,
+    "recall": 99.05989753003797
+  },
+  "latency_ms": 0.8727340000405093,
+  "latency_p90_ms": 0.9722900000269874,
+  "latency_p99_ms": 1.3964877999114842,
+  "fps": 1145.8245008829535,
+  "throughput_b8_fps": 1313.901820318393,
+  "latency_b8_ms": 6.088735000048473,
+  "size_mb": 0.5016136169433594,
+  "size_gzip_mb": 0.447174072265625,
+  "memory_mb": 11.7265625,
+  "model_path": "artifacts/seg_unet/model_int8_entropy.onnx",
+  "model_hash": "ef6072071475ab4b",
+  "dataset_version": "synthetic-v2",
+  "dataset_fingerprint": "dcb0db436127",
+  "validation_vs_fp32": {
+    "max_abs_err": 0.7958722114562988,
+    "mean_abs_err": 0.022382965557748234,
+    "rel_err": 0.008752738520169868,
+    "cosine": 0.9999223389317713
+  },
+  "notes": "static QDQ, per-channel weights, entropy calibration, 256 train images",
+  "params": 488069,
+  "nonzero_params": 488069,
+  "macs": 169148416,
+  "timestamp": "2026-12-11T10:33:25",
+  "git_commit": "888867a",
+  "hardware": {
+    "device": "cpu",
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+    "logical_cores": 2,
+    "threads_used": 2,
+    "machine": "x86_64"
+  },
+  "software": {
+    "python": "3.13.18",
+    "torch": "2.15.0+cu132",
+    "onnx": "1.23.2",
+    "onnxruntime": "1.29.0",
+    "openvino": "2026.5.1-23908-ab249a03430-releases/2026/5.1",
+    "nncf": "3.5.0",
+    "torch_pruning": "1.6.0",
+    "numpy": "2.5.3",
+    "cv2": "5.0.0"
+  }
+}
