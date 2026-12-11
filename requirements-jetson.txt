@@ -1,0 +1,12 @@
+# JetPack provides tensorrt, CUDA and a Jetson PyTorch wheel (install it from NVIDIA's Jetson index).
+onnx
+onnxruntime-gpu   # Jetson build from the Jetson AI Lab index
+onnxslim
+cuda-python
+torch-pruning
+thop
+numpy
+pandas
+matplotlib
+psutil
+pyyaml
