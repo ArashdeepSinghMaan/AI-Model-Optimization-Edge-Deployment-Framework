@@ -1,0 +1,312 @@
+[
+ {
+  "layer": "stem.0.conv",
+  "type": "Conv2d",
+  "out_shape": "16x64x64",
+  "params": 432,
+  "macs": 1769472,
+  "act_kb": 256.0,
+  "time_ms": 0.0725120003153279,
+  "time_pct": 3.2756167444002986
+ },
+ {
+  "layer": "stem.0.bn",
+  "type": "BatchNorm2d",
+  "out_shape": "16x64x64",
+  "params": 16,
+  "macs": 0,
+  "act_kb": 256.0,
+  "time_ms": 0.030748999961360823,
+  "time_pct": 1.3890382103513232
+ },
+ {
+  "layer": "stem.0.act",
+  "type": "ReLU",
+  "out_shape": "16x64x64",
+  "params": 0,
+  "macs": 0,
+  "act_kb": 256.0,
+  "time_ms": 0.010798000403156038,
+  "time_pct": 0.4877828603928667
+ },
+ {
+  "layer": "stem.1.conv",
+  "type": "Conv2d",
+  "out_shape": "32x32x32",
+  "params": 4608,
+  "macs": 4718592,
+  "act_kb": 128.0,
+  "time_ms": 0.14713700011270703,
+  "time_pct": 6.6466849513753115
+ },
+ {
+  "layer": "stem.1.bn",
+  "type": "BatchNorm2d",
+  "out_shape": "32x32x32",
+  "params": 32,
+  "macs": 0,
+  "act_kb": 128.0,
+  "time_ms": 0.019548000182112446,
+  "time_pct": 0.8830504804393364
+ },
+ {
+  "layer": "stem.1.act",
+  "type": "ReLU",
+  "out_shape": "32x32x32",
+  "params": 0,
+  "macs": 0,
+  "act_kb": 128.0,
+  "time_ms": 0.015370999790320639,
+  "time_pct": 0.6943609895244425
+ },
+ {
+  "layer": "e1.0.conv",
+  "type": "Conv2d",
+  "out_shape": "64x16x16",
+  "params": 18432,
+  "macs": 4718592,
+  "act_kb": 64.0,
+  "time_ms": 0.13666699987879838,
+  "time_pct": 6.173718988073694
+ },
+ {
+  "layer": "e1.0.bn",
+  "type": "BatchNorm2d",
+  "out_shape": "64x16x16",
+  "params": 64,
+  "macs": 0,
+  "act_kb": 64.0,
+  "time_ms": 0.016171999959624372,
+  "time_pct": 0.7305449253616692
+ },
+ {
+  "layer": "e1.0.act",
+  "type": "ReLU",
+  "out_shape": "64x16x16",
+  "params": 0,
+  "macs": 0,
+  "act_kb": 64.0,
+  "time_ms": 0.009272000170312822,
+  "time_pct": 0.41884817519699613
+ },
+ {
+  "layer": "e1.1.conv",
+  "type": "Conv2d",
+  "out_shape": "64x16x16",
+  "params": 36864,
+  "macs": 9437184,
+  "act_kb": 64.0,
+  "time_ms": 0.1390969996464264,
+  "time_pct": 6.283490445116904
+ },
+ {
+  "layer": "e1.1.bn",
+  "type": "BatchNorm2d",
+  "out_shape": "64x16x16",
+  "params": 64,
+  "macs": 0,
+  "act_kb": 64.0,
+  "time_ms": 0.018561000160843832,
+  "time_pct": 0.8384642908109763
+ },
+ {
+  "layer": "e1.1.act",
+  "type": "ReLU",
+  "out_shape": "64x16x16",
+  "params": 0,
+  "macs": 0,
+  "act_kb": 64.0,
+  "time_ms": 0.009311000212619547,
+  "time_pct": 0.4206099414019925
+ },
+ {
+  "layer": "e2.0.conv",
+  "type": "Conv2d",
+  "out_shape": "128x8x8",
+  "params": 73728,
+  "macs": 4718592,
+  "act_kb": 32.0,
+  "time_ms": 0.09752000005391892,
+  "time_pct": 4.4053142059440695
+ },
+ {
+  "layer": "e2.0.bn",
+  "type": "BatchNorm2d",
+  "out_shape": "128x8x8",
+  "params": 128,
+  "macs": 0,
+  "act_kb": 32.0,
+  "time_ms": 0.01448500006517861,
+  "time_pct": 0.6543373310597923
+ },
+ {
+  "layer": "e2.0.act",
+  "type": "ReLU",
+  "out_shape": "128x8x8",
+  "params": 0,
+  "macs": 0,
+  "act_kb": 32.0,
+  "time_ms": 0.007181999990280019,
+  "time_pct": 0.32443567029099174
+ },
+ {
+  "layer": "e2.1.conv",
+  "type": "Conv2d",
+  "out_shape": "128x8x8",
+  "params": 147456,
+  "macs": 9437184,
+  "act_kb": 32.0,
+  "time_ms": 0.14002700027049286,
+  "time_pct": 6.325501775700083
+ },
+ {
+  "layer": "e2.1.bn",
+  "type": "BatchNorm2d",
+  "out_shape": "128x8x8",
+  "params": 128,
+  "macs": 0,
+  "act_kb": 32.0,
+  "time_ms": 0.017562999801157275,
+  "time_pct": 0.7933811780173581
+ },
+ {
+  "layer": "e2.1.act",
+  "type": "ReLU",
+  "out_shape": "128x8x8",
+  "params": 0,
+  "macs": 0,
+  "act_kb": 32.0,
+  "time_ms": 0.008240000170189887,
+  "time_pct": 0.37222918156941004
+ },
+ {
+  "layer": "d2.conv1.conv",
+  "type": "Conv2d",
+  "out_shape": "64x16x16",
+  "params": 110592,
+  "macs": 28311552,
+  "act_kb": 64.0,
+  "time_ms": 0.3350970000610687,
+  "time_pct": 15.13748537655937
+ },
+ {
+  "layer": "d2.conv1.bn",
+  "type": "BatchNorm2d",
+  "out_shape": "64x16x16",
+  "params": 64,
+  "macs": 0,
+  "act_kb": 64.0,
+  "time_ms": 0.029195000024628825,
+  "time_pct": 1.3188386821157143
+ },
+ {
+  "layer": "d2.conv1.act",
+  "type": "ReLU",
+  "out_shape": "64x16x16",
+  "params": 0,
+  "macs": 0,
+  "act_kb": 64.0,
+  "time_ms": 0.013292999938130379,
+  "time_pct": 0.6004905807494011
+ },
+ {
+  "layer": "d2.conv2.conv",
+  "type": "Conv2d",
+  "out_shape": "64x16x16",
+  "params": 36864,
+  "macs": 9437184,
+  "act_kb": 64.0,
+  "time_ms": 0.13999799966768478,
+  "time_pct": 6.324191718609632
+ },
+ {
+  "layer": "d2.conv2.bn",
+  "type": "BatchNorm2d",
+  "out_shape": "64x16x16",
+  "params": 64,
+  "macs": 0,
+  "act_kb": 64.0,
+  "time_ms": 0.019987000086985063,
+  "time_pct": 0.9028816178088418
+ },
+ {
+  "layer": "d2.conv2.act",
+  "type": "ReLU",
+  "out_shape": "64x16x16",
+  "params": 0,
+  "macs": 0,
+  "act_kb": 64.0,
+  "time_ms": 0.009453000075154705,
+  "time_pct": 0.42702456415960494
+ },
+ {
+  "layer": "d1.conv1.conv",
+  "type": "Conv2d",
+  "out_shape": "32x32x32",
+  "params": 27648,
+  "macs": 28311552,
+  "act_kb": 128.0,
+  "time_ms": 0.3757659997063456,
+  "time_pct": 16.974644131479543
+ },
+ {
+  "layer": "d1.conv1.bn",
+  "type": "BatchNorm2d",
+  "out_shape": "32x32x32",
+  "params": 32,
+  "macs": 0,
+  "act_kb": 128.0,
+  "time_ms": 0.03043000015168218,
+  "time_pct": 1.3746278904939218
+ },
+ {
+  "layer": "d1.conv1.act",
+  "type": "ReLU",
+  "out_shape": "32x32x32",
+  "params": 0,
+  "macs": 0,
+  "act_kb": 128.0,
+  "time_ms": 0.018867999642679933,
+  "time_pct": 0.8523325145374148
+ },
+ {
+  "layer": "d1.conv2.conv",
+  "type": "Conv2d",
+  "out_shape": "32x32x32",
+  "params": 9216,
+  "macs": 9437184,
+  "act_kb": 128.0,
+  "time_ms": 0.1828429999477521,
+  "time_pct": 8.259647915113945
+ },
+ {
+  "layer": "d1.conv2.bn",
+  "type": "BatchNorm2d",
+  "out_shape": "32x32x32",
+  "params": 32,
+  "macs": 0,
+  "act_kb": 128.0,
+  "time_ms": 0.018582999928185018,
+  "time_pct": 0.8394580960564849
+ },
+ {
+  "layer": "d1.conv2.act",
+  "type": "ReLU",
+  "out_shape": "32x32x32",
+  "params": 0,
+  "macs": 0,
+  "act_kb": 128.0,
+  "time_ms": 0.014889999874867499,
+  "time_pct": 0.6726325670528259
+ },
+ {
+  "layer": "head",
+  "type": "Conv2d",
+  "out_shape": "5x32x32",
+  "params": 160,
+  "macs": 163840,
+  "act_kb": 20.0,
+  "time_ms": 0.1150749999396794,
+  "time_pct": 5.198334000235788
+ }
+]

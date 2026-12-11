@@ -1,0 +1,17 @@
+torch>=2.4
+onnx>=1.16
+onnxruntime>=1.18
+onnxscript
+onnxslim
+onnxconverter-common
+openvino>=2024.3
+nncf>=2.12
+torch-pruning>=1.4
+thop
+opencv-python-headless
+numpy
+pandas
+matplotlib
+psutil
+pyyaml
+pytest

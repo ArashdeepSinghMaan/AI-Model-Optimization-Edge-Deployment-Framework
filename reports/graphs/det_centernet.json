@@ -1,0 +1,50 @@
+{
+ "raw_no_folding": {
+  "nodes": 60,
+  "ops": {
+   "Constant": 14,
+   "Conv": 11,
+   "BatchNormalization": 10,
+   "Relu": 10,
+   "Concat": 3,
+   "Resize": 1,
+   "Unsqueeze": 8,
+   "Slice": 2,
+   "Sigmoid": 1
+  }
+ },
+ "exported": {
+  "nodes": 36,
+  "ops": {
+   "Conv": 11,
+   "Relu": 10,
+   "Constant": 9,
+   "Resize": 1,
+   "Concat": 2,
+   "Slice": 2,
+   "Sigmoid": 1
+  }
+ },
+ "onnxslim": {
+  "nodes": 27,
+  "ops": {
+   "Conv": 11,
+   "Relu": 10,
+   "Resize": 1,
+   "Concat": 2,
+   "Slice": 2,
+   "Sigmoid": 1
+  }
+ },
+ "ort_extended_fused": {
+  "nodes": 16,
+  "ops": {
+   "FusedConv": 10,
+   "Resize": 1,
+   "Concat": 2,
+   "Conv": 1,
+   "Split": 1,
+   "Sigmoid": 1
+  }
+ }
+}

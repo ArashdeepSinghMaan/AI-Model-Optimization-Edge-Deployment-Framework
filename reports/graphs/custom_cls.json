@@ -1,0 +1,42 @@
+{
+ "raw_no_folding": {
+  "nodes": 27,
+  "ops": {
+   "Conv": 8,
+   "BatchNormalization": 8,
+   "Relu": 8,
+   "GlobalAveragePool": 1,
+   "Flatten": 1,
+   "Gemm": 1
+  }
+ },
+ "exported": {
+  "nodes": 19,
+  "ops": {
+   "Conv": 8,
+   "Relu": 8,
+   "GlobalAveragePool": 1,
+   "Flatten": 1,
+   "Gemm": 1
+  }
+ },
+ "onnxslim": {
+  "nodes": 19,
+  "ops": {
+   "Conv": 8,
+   "Relu": 8,
+   "GlobalAveragePool": 1,
+   "Flatten": 1,
+   "Gemm": 1
+  }
+ },
+ "ort_extended_fused": {
+  "nodes": 11,
+  "ops": {
+   "FusedConv": 8,
+   "GlobalAveragePool": 1,
+   "Flatten": 1,
+   "Gemm": 1
+  }
+ }
+}

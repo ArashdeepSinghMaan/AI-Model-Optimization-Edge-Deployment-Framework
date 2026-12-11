@@ -1,0 +1,41 @@
+{
+ "raw_no_folding": {
+  "nodes": 58,
+  "ops": {
+   "Conv": 15,
+   "BatchNormalization": 14,
+   "Relu": 14,
+   "Constant": 6,
+   "Concat": 6,
+   "Resize": 3
+  }
+ },
+ "exported": {
+  "nodes": 38,
+  "ops": {
+   "Conv": 15,
+   "Relu": 14,
+   "Constant": 3,
+   "Resize": 3,
+   "Concat": 3
+  }
+ },
+ "onnxslim": {
+  "nodes": 35,
+  "ops": {
+   "Conv": 15,
+   "Relu": 14,
+   "Resize": 3,
+   "Concat": 3
+  }
+ },
+ "ort_extended_fused": {
+  "nodes": 21,
+  "ops": {
+   "FusedConv": 14,
+   "Resize": 3,
+   "Concat": 3,
+   "Conv": 1
+  }
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "task": "custom_cls",
+ "frame": "640x480 BGR uint8",
+ "pipelines": [
+  {
+   "label": "naive: numpy pre + PyTorch eager FP32",
+   "backend": "pytorch",
+   "precision": "fp32",
+   "stages_ms": {
+    "capture": 0.14733149998846784,
+    "preprocess": 0.10281199990913592,
+    "inference": 1.9173064999904454,
+    "postprocess": 0.005470999894896522
+   },
+   "end_to_end_ms": 2.1796360001644643,
+   "fps": 458.79220196608287
+  },
+  {
+   "label": "opencv blob + ORT FP32",
+   "backend": "onnxruntime",
+   "precision": "fp32",
+   "stages_ms": {
+    "capture": 0.12110849991131545,
+    "preprocess": 0.03881850000198028,
+    "inference": 0.4772654999669612,
+    "postprocess": 0.003360499931659433
+   },
+   "end_to_end_ms": 0.6456749999870226,
+   "fps": 1548.7667944710558
+  },
+  {
+   "label": "uint8 resize+LUT + OpenVINO FP32",
+   "backend": "openvino",
+   "precision": "fp32",
+   "stages_ms": {
+    "capture": 0.12999649993616913,
+    "preprocess": 0.06377499994414393,
+    "inference": 0.7641270001386147,
+    "postprocess": 0.003633999995145132
+   },
+   "end_to_end_ms": 0.9703129999252269,
+   "fps": 1030.595282220336
+  },
+  {
+   "label": "opencv blob + OpenVINO INT8",
+   "backend": "openvino",
+   "precision": "int8",
+   "stages_ms": {
+    "capture": 0.133215999994718,
+    "preprocess": 0.05552200002512109,
+    "inference": 0.4574014999434439,
+    "postprocess": 0.0031970000691217138
+   },
+   "end_to_end_ms": 0.6709525000587746,
+   "fps": 1490.4184721159863
+  }
+ ],
+ "preprocess_variants": {
+  "numpy_naive": {
+   "ms": 0.08099450008103304,
+   "max_abs_diff_vs_naive": 0.0
+  },
+  "opencv_blob": {
+   "ms": 0.03698849991451425,
+   "max_abs_diff_vs_naive": 1.1920928955078125e-07
+  },
+  "uint8_resize_lut": {
+   "ms": 0.04018150002593757,
+   "max_abs_diff_vs_naive": 1.1827796697616577e-07
+  }
+ }
+}

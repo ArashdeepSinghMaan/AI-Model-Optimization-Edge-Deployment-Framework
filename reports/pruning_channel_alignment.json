@@ -1,0 +1,110 @@
+{
+ "seg_unet/dense": {
+  "first_channels": [
+   16,
+   16,
+   32,
+   32
+  ],
+  "ort_p50_ms": 1.509
+ },
+ "seg_unet/p10_round4": {
+  "first_channels": [
+   12,
+   12,
+   28,
+   28
+  ],
+  "ort_p50_ms": 2.006
+ },
+ "seg_unet/p10_round8": {
+  "first_channels": [
+   8,
+   8,
+   24,
+   24
+  ],
+  "ort_p50_ms": 1.427
+ },
+ "seg_unet/p10_round16": {
+  "first_channels": [
+   16,
+   16,
+   16,
+   16
+  ],
+  "ort_p50_ms": 0.997
+ },
+ "det_centernet/dense": {
+  "first_channels": [
+   16,
+   32,
+   32,
+   64
+  ],
+  "ort_p50_ms": 0.736
+ },
+ "det_centernet/p10_round4": {
+  "first_channels": [
+   12,
+   28,
+   28,
+   56
+  ],
+  "ort_p50_ms": 0.733
+ },
+ "det_centernet/p10_round8": {
+  "first_channels": [
+   8,
+   24,
+   24,
+   56
+  ],
+  "ort_p50_ms": 0.718
+ },
+ "det_centernet/p10_round16": {
+  "first_channels": [
+   16,
+   16,
+   16,
+   48
+  ],
+  "ort_p50_ms": 0.489
+ },
+ "fan_kp/dense": {
+  "first_channels": [
+   16,
+   32,
+   64,
+   64
+  ],
+  "ort_p50_ms": 0.848
+ },
+ "fan_kp/p10_round4": {
+  "first_channels": [
+   12,
+   28,
+   56,
+   56
+  ],
+  "ort_p50_ms": 1.068
+ },
+ "fan_kp/p10_round8": {
+  "first_channels": [
+   8,
+   24,
+   56,
+   56
+  ],
+  "ort_p50_ms": 0.971
+ },
+ "fan_kp/p10_round16": {
+  "first_channels": [
+   16,
+   16,
+   48,
+   48
+  ],
+  "ort_p50_ms": 0.558
+ }
+}
