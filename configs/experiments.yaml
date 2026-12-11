@@ -1,0 +1,44 @@
+# Experiment registry. IDs are stable across tasks; every record in results/results.jsonl
+# carries exp_id + task + variant. Implemented in scripts/run_experiments.py.
+defaults:
+  input_size: 64
+  threads: 2                 # AMO_THREADS, applied to every backend
+  latency: {warmup: 30, min_iters: 200, min_time_s: 1.0, batch: [1, 8]}
+  calibration: {split: train, images: 256}
+  finetune_epochs: "max(2, epochs // 4)"
+  accuracy_budget: {top1: 1.0, mIoU: 1.0, mAP50_95: 1.0, NME: 0.25}
+
+tasks:
+  custom_cls:    {model: ShapeNet,       data: classification, metric: top1,     epochs: 8,  n_train: 6000, n_val: 1000}
+  seg_unet:      {model: UNetSmall,      data: scenes,         metric: mIoU,     epochs: 8,  n_train: 4000, n_val: 500}
+  det_centernet: {model: CenterNetSmall, data: scenes,         metric: mAP50_95, epochs: 12, n_train: 4000, n_val: 500}
+  fan_kp:        {model: FANSmall,       data: faces,          metric: NME,      epochs: 10, n_train: 4000, n_val: 500}
+
+experiments:
+  EXP-001: baseline PyTorch FP32 (eager)
+  EXP-002: PyTorch BF16 (CPU analogue of FP16)
+  EXP-003: Conv+BN folding in PyTorch
+  EXP-004: TorchScript trace + freeze
+  EXP-005: ONNX export + validation, ONNX Runtime FP32
+  EXP-006: ONNX Runtime graph-optimization levels (disabled/basic/extended/all)
+  EXP-007: ONNX FP16 on ORT CPU
+  EXP-008: OpenVINO FP32
+  EXP-009: OpenVINO FP16-compressed IR
+  EXP-010: PTQ INT8 ORT, MinMax calibration
+  EXP-011: PTQ INT8 ORT, Entropy calibration
+  EXP-012: PTQ INT8 ORT, Percentile calibration
+  EXP-013: PTQ INT8 OpenVINO NNCF
+  EXP-014: QAT (fake-quant fine-tune) -> INT8 ORT / OpenVINO
+  EXP-015: Unstructured pruning 50% + fine-tune
+  EXP-016: Structured pruning 10% + fine-tune
+  EXP-017: Structured pruning 30% + fine-tune
+  EXP-018: Structured pruning 50% + fine-tune
+  EXP-019: Structured pruning 70% + fine-tune
+  EXP-020: Architecture - 0.5x width, no distillation
+  EXP-021: Knowledge distillation into 0.5x width student
+  EXP-022: Combined structured pruning 30/50% + INT8
+  EXP-023: Per-layer INT8 sensitivity (reports/sensitivity)
+  EXP-024: End-to-end camera pipeline (reports/end_to_end)
+  EXP-027: Structured pruning 50/70% with full-length fine-tune
+  EXP-025: TensorRT FP16 on Jetson Orin (pending hardware)
+  EXP-026: TensorRT INT8 on Jetson Orin (pending hardware)
